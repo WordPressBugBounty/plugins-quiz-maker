@@ -6364,10 +6364,14 @@ class Quiz_Maker_Public
                                 }
                                 $correctness_results["question_id_" . $question_id] = $this->check_answer_correctness($question_id, $questions_answer, $calculate_score);
                             }else{
+                                // A single selected answer comes as a scalar, not an array.
+                                // It is correct only if it is the one and only correct answer.
+                                $questions_answer = intval($questions_answer);
+                                $single_answer_correctness = $this->isHomogenous( array( $this->check_answer_correctness($question_id, $questions_answer, $calculate_score) ), $question_id );
                                 if(!$continue){
-                                    $correctness[$question_id] = false;
+                                    $correctness[$question_id] = $single_answer_correctness;
                                 }
-                                $correctness_results["question_id_" . $question_id] = false;
+                                $correctness_results["question_id_" . $question_id] = $single_answer_correctness;
                             }
                         }
                     } elseif($this->has_text_answer($question_id)) {

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Poedit 2.3\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: __;_e;_n_noop:1,2;_x;_ex;_n;_nx;_n_noop;_nx_noop;esc_html__;esc_html_e;esc_html_x;esc_attr__;esc_attr_x;esc_attr_e\n"
 "X-Poedit-Basepath: .\n"
@@ -35,7 +35,7 @@ msgid "Maybe something went wrong."
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:248
-#: ../admin/class-quiz-maker-admin.php:8433
+#: ../admin/class-quiz-maker-admin.php:8554
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:11697
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:11717
 #: ../admin/partials/results/quiz-maker-all-reviews-display.php:159
@@ -92,7 +92,7 @@ msgid "Searching..."
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:278
-#: ../admin/class-quiz-maker-admin.php:7934
+#: ../admin/class-quiz-maker-admin.php:8055
 msgid "Activated"
 msgstr ""
 
@@ -140,12 +140,12 @@ msgid "You must select new questions to add to the quiz."
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:292
-#: ../admin/class-quiz-maker-admin.php:8350
+#: ../admin/class-quiz-maker-admin.php:8471
 msgid "Mark as done"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:293
-#: ../admin/class-quiz-maker-admin.php:8348
+#: ../admin/class-quiz-maker-admin.php:8469
 msgid "Unmark as done"
 msgstr ""
 
@@ -311,7 +311,7 @@ msgid "Create question"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:336
-#: ../admin/class-quiz-maker-admin.php:8282
+#: ../admin/class-quiz-maker-admin.php:8403
 #: ../admin/partials/dashboard/quiz-maker-dashboard-display.php:80
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:1958
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:2104
@@ -321,8 +321,8 @@ msgid "Insert questions"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:338
-#: ../admin/class-quiz-maker-admin.php:4542
-#: ../admin/class-quiz-maker-admin.php:6231
+#: ../admin/class-quiz-maker-admin.php:4543
+#: ../admin/class-quiz-maker-admin.php:6232
 msgid "Coupon code copied!"
 msgstr ""
 
@@ -475,7 +475,7 @@ msgid "Last"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:384
-#: ../admin/class-quiz-maker-admin.php:8436
+#: ../admin/class-quiz-maker-admin.php:8557
 #: ../includes/class-quiz-maker-data.php:315
 #: ../public/class-quiz-maker-public.php:170
 #: ../public/class-quiz-maker-public.php:301
@@ -509,7 +509,7 @@ msgstr ""
 #: ../admin/class-quiz-maker-admin.php:652
 #: ../admin/class-quiz-maker-admin.php:653
 #: ../admin/class-quiz-maker-admin.php:1086
-#: ../admin/class-quiz-maker-admin.php:8285
+#: ../admin/class-quiz-maker-admin.php:8406
 #: ../admin/partials/quizes/quiz-maker-quizes-display.php:125
 #: ../includes/lists/class-quiz-maker-quizes-list-table.php:28
 msgid "Quizzes"
@@ -552,7 +552,7 @@ msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:735
 #: ../admin/class-quiz-maker-admin.php:736
-#: ../admin/class-quiz-maker-admin.php:8085
+#: ../admin/class-quiz-maker-admin.php:8206
 #: ../admin/partials/settings/quiz-maker-settings.php:5711
 msgid "Custom Fields"
 msgstr ""
@@ -646,7 +646,7 @@ msgid "Demo"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:943
-#: ../admin/class-quiz-maker-admin.php:8102
+#: ../admin/class-quiz-maker-admin.php:8223
 #: ../admin/partials/attributes/quiz-maker-attributes-display.php:77
 #: ../admin/partials/attributes/quiz-maker-attributes-display.php:100
 #: ../admin/partials/integrations/quiz-maker-integrations.php:95
@@ -1163,7 +1163,7 @@ msgid "The user has not answered this question."
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:3288
-#: ../admin/class-quiz-maker-admin.php:6176
+#: ../admin/class-quiz-maker-admin.php:6177
 #: ../includes/class-quiz-maker-feedback.php:130
 #: ../pb_templates/quiz_maker_elementor.php:9
 #: ../pb_templates/quiz_maker_elementor.php:22
@@ -1251,65 +1251,57 @@ msgstr ""
 msgid "If you love our plugin, please do big favor and rate us on"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:3884
+#: ../admin/class-quiz-maker-admin.php:3885
 msgid "Limited Time <span style='color:#E85011;'>50%</span> SALE on <br><span><a href='https://ays-pro.com/mega-bundle' target='_blank' style='color:#E85011; text-decoration: underline;'>Mega Bundle</a></span> (Quiz + Survey + Poll)!"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:3931
-#: ../admin/class-quiz-maker-admin.php:3997
-#: ../admin/class-quiz-maker-admin.php:4079
-#: ../admin/class-quiz-maker-admin.php:4140
-#: ../admin/class-quiz-maker-admin.php:4178
-#: ../admin/class-quiz-maker-admin.php:4236
-#: ../admin/class-quiz-maker-admin.php:4869
+#: ../admin/class-quiz-maker-admin.php:3932
+#: ../admin/class-quiz-maker-admin.php:3998
+#: ../admin/class-quiz-maker-admin.php:4080
+#: ../admin/class-quiz-maker-admin.php:4141
+#: ../admin/class-quiz-maker-admin.php:4179
+#: ../admin/class-quiz-maker-admin.php:4237
+#: ../admin/class-quiz-maker-admin.php:4870
 msgid "Buy Now !"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:3951
+#: ../admin/class-quiz-maker-admin.php:3952
 msgid "Limited Time <span class='ays-quiz-dicount-wrap-color'>20%</span> SALE on <br><span><a href='https://quiz-plugin.com/pricing/' target='_blank' class='ays-quiz-dicount-wrap-color ays-quiz-dicount-wrap-text-decoration' style='display:block;'>Quiz Maker Premium Versions</a></span>"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4035
+#: ../admin/class-quiz-maker-admin.php:4036
 msgid "The BIGGEST <span class='ays-quiz-dicount-wrap-color' style='color:#000;'>50%</span> SALE on <br><span><a href='https://ays-pro.com/mega-bundle' target='_blank' class='ays-quiz-dicount-wrap-color ays-quiz-dicount-wrap-text-decoration' style='display:block;color:#000'>Christmas Bundle</a></span> (Quiz+Survey+Poll)!"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4099
+#: ../admin/class-quiz-maker-admin.php:4100
 msgid "Spring is here! <span class='ays-quiz-dicount-wrap-color'>40%</span> SALE on <br><span><a href='https://ays-pro.com/spring-bundle' target='_blank' class='ays-quiz-dicount-wrap-color ays-quiz-dicount-wrap-text-decoration' style='display:block;'>Spring Bundle</a></span> (Quiz+Copy+Popup) !"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4160
+#: ../admin/class-quiz-maker-admin.php:4161
 msgid "Spring is here! <span class='ays-quiz-dicount-wrap-color'>50%</span> SALE on <span><a href='https://ays-pro.com/spring-bundle' target='_blank' class='ays-quiz-dicount-wrap-color ays-quiz-dicount-wrap-text-decoration'>Spring Bundle</a></span><span style='display: block;'>Quiz + Popup + Copy</span>"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4197
+#: ../admin/class-quiz-maker-admin.php:4198
 msgid ""
 "Limited Time <span class='ays-quiz-dicount-wrap-color-helloween' style='color:#b2ff00;'>30%</span> <span> SALE on</span><br><span style='' class='ays-quiz-helloween-bundle'><a href='https://quiz-plugin.com/pricing/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=helloween-sale-banner' target='_blank' class='ays-quiz-dicount-wrap-color-helloween ays-quiz-dicount-wrap-text-decoration-helloween' style='display:block; color:#b2ff00;margin-right:6px;'>Quiz Maker</a>\n"
 "                            </span>"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4272
+#: ../admin/class-quiz-maker-admin.php:4273
 msgid "Limited Time"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4272
+#: ../admin/class-quiz-maker-admin.php:4273
 msgid "50%"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4273
-#: ../admin/class-quiz-maker-admin.php:4953
+#: ../admin/class-quiz-maker-admin.php:4274
+#: ../admin/class-quiz-maker-admin.php:4954
 msgid "Mega Bundle"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4273
+#: ../admin/class-quiz-maker-admin.php:4274
 msgid "(Quiz + Survey + Poll)!"
-msgstr ""
-
-#: ../admin/class-quiz-maker-admin.php:4281
-#: ../admin/class-quiz-maker-admin.php:4692
-#: ../admin/class-quiz-maker-admin.php:4900
-#: ../admin/class-quiz-maker-admin.php:4994
-#: ../admin/class-quiz-maker-admin.php:5133
-msgid "Days"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:4282
@@ -1317,7 +1309,7 @@ msgstr ""
 #: ../admin/class-quiz-maker-admin.php:4901
 #: ../admin/class-quiz-maker-admin.php:4995
 #: ../admin/class-quiz-maker-admin.php:5134
-msgid "Hours"
+msgid "Days"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:4283
@@ -1325,7 +1317,7 @@ msgstr ""
 #: ../admin/class-quiz-maker-admin.php:4902
 #: ../admin/class-quiz-maker-admin.php:4996
 #: ../admin/class-quiz-maker-admin.php:5135
-msgid "Minutes"
+msgid "Hours"
 msgstr ""
 
 #: ../admin/class-quiz-maker-admin.php:4284
@@ -1333,36 +1325,45 @@ msgstr ""
 #: ../admin/class-quiz-maker-admin.php:4903
 #: ../admin/class-quiz-maker-admin.php:4997
 #: ../admin/class-quiz-maker-admin.php:5136
+msgid "Minutes"
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:4285
+#: ../admin/class-quiz-maker-admin.php:4696
+#: ../admin/class-quiz-maker-admin.php:4904
+#: ../admin/class-quiz-maker-admin.php:4998
+#: ../admin/class-quiz-maker-admin.php:5137
 msgid "Seconds"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4298
+#: ../admin/class-quiz-maker-admin.php:4299
 msgid "BUY NOW!"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4306
-#: ../admin/class-quiz-maker-admin.php:4464
-#: ../admin/class-quiz-maker-admin.php:4940
-#: ../admin/class-quiz-maker-admin.php:5041
-#: ../admin/class-quiz-maker-admin.php:5115
-#: ../admin/class-quiz-maker-admin.php:5247
-#: ../admin/class-quiz-maker-admin.php:5608
-#: ../admin/class-quiz-maker-admin.php:6209
-#: ../admin/class-quiz-maker-admin.php:6626
-#: ../admin/class-quiz-maker-admin.php:6738
+#: ../admin/class-quiz-maker-admin.php:4307
+#: ../admin/class-quiz-maker-admin.php:4465
+#: ../admin/class-quiz-maker-admin.php:4941
+#: ../admin/class-quiz-maker-admin.php:5042
+#: ../admin/class-quiz-maker-admin.php:5116
+#: ../admin/class-quiz-maker-admin.php:5248
+#: ../admin/class-quiz-maker-admin.php:5609
+#: ../admin/class-quiz-maker-admin.php:6210
+#: ../admin/class-quiz-maker-admin.php:6636
+#: ../admin/class-quiz-maker-admin.php:6747
+#: ../admin/class-quiz-maker-admin.php:6859
 msgid "Dismiss ad"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4330
+#: ../admin/class-quiz-maker-admin.php:4331
 msgid "New Integration with <span><a href='https://wordpress.org/plugins/chart-builder/' target='_blank' style='color:#98FBA6; text-decoration: underline;'>Chart Builder</a></span> plugin"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4333
+#: ../admin/class-quiz-maker-admin.php:4334
 msgid "The integration will allow you to create beautiful charts based on your quiz data and share them with your users."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4334
-#: ../admin/class-quiz-maker-admin.php:4378
+#: ../admin/class-quiz-maker-admin.php:4335
+#: ../admin/class-quiz-maker-admin.php:4379
 #: ../admin/partials/features/quiz-maker-addons-display.php:27
 #: ../admin/partials/features/quiz-maker-addons-display.php:40
 #: ../admin/partials/features/quiz-maker-addons-display.php:53
@@ -1381,45 +1382,45 @@ msgstr ""
 msgid "Watch video"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4353
-#: ../admin/class-quiz-maker-admin.php:4397
+#: ../admin/class-quiz-maker-admin.php:4354
+#: ../admin/class-quiz-maker-admin.php:4398
 msgid "Install Now !"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4374
+#: ../admin/class-quiz-maker-admin.php:4375
 msgid "New Integration with <span><a href='https://wordpress.org/plugins/fox-lms/' target='_blank' style='color:#FF5104; text-decoration: underline;'>FoxLMS</a></span> plugin"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4377
+#: ../admin/class-quiz-maker-admin.php:4378
 msgid "The integration will allow you to add your quizzes into your courses."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4437
+#: ../admin/class-quiz-maker-admin.php:4438
 #, php-format
 msgid "Upgrade to %1$s Quiz Maker Pro %2$s"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4444
-#: ../admin/class-quiz-maker-admin.php:5102
+#: ../admin/class-quiz-maker-admin.php:4445
+#: ../admin/class-quiz-maker-admin.php:5103
 msgid "30 Day Money Back Guarantee"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4511
+#: ../admin/class-quiz-maker-admin.php:4512
 msgid "Click to copy coupon code"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4520
-#: ../admin/class-quiz-maker-admin.php:5153
-#: ../admin/class-quiz-maker-admin.php:6198
-#: ../admin/class-quiz-maker-admin.php:8027
+#: ../admin/class-quiz-maker-admin.php:4521
+#: ../admin/class-quiz-maker-admin.php:5154
+#: ../admin/class-quiz-maker-admin.php:6199
+#: ../admin/class-quiz-maker-admin.php:8148
 msgid "Buy Now"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4522
-#: ../admin/class-quiz-maker-admin.php:4870
-#: ../admin/class-quiz-maker-admin.php:4961
-#: ../admin/class-quiz-maker-admin.php:5064
-#: ../admin/class-quiz-maker-admin.php:5155
+#: ../admin/class-quiz-maker-admin.php:4523
+#: ../admin/class-quiz-maker-admin.php:4871
+#: ../admin/class-quiz-maker-admin.php:4962
+#: ../admin/class-quiz-maker-admin.php:5065
+#: ../admin/class-quiz-maker-admin.php:5156
 #: ../admin/partials/attributes/quiz-maker-attributes-display.php:134
 #: ../admin/partials/questions/quiz-maker-questions-display.php:265
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:11901
@@ -1430,447 +1431,474 @@ msgstr ""
 msgid "One-time payment"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4666
+#: ../admin/class-quiz-maker-admin.php:4667
 msgid "Coupon Code"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4709
-#: ../admin/class-quiz-maker-admin.php:4959
-#: ../admin/class-quiz-maker-admin.php:5062
+#: ../admin/class-quiz-maker-admin.php:4710
+#: ../admin/class-quiz-maker-admin.php:4960
+#: ../admin/class-quiz-maker-admin.php:5063
 msgid "Get Your Deal"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4845
-#: ../admin/class-quiz-maker-admin.php:4896
-#: ../admin/class-quiz-maker-admin.php:4990
+#: ../admin/class-quiz-maker-admin.php:4846
+#: ../admin/class-quiz-maker-admin.php:4897
+#: ../admin/class-quiz-maker-admin.php:4991
 msgid "Offer ends in:"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4923
+#: ../admin/class-quiz-maker-admin.php:4924
 msgid "<span><a href='https://ays-pro.com/mega-bundle?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=black-friday-mega-bundle-sale-banner' class='ays-quiz-black-friday-bundle-title-link' target='_blank'>Black Friday Sale</a></span>"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:4930
+#: ../admin/class-quiz-maker-admin.php:4931
 msgid "50% OFF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5020
+#: ../admin/class-quiz-maker-admin.php:5021
 #, php-format
 msgid "%1$s Christmas Sale %2$s"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5031
+#: ../admin/class-quiz-maker-admin.php:5032
 msgid "20% Extra OFF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5057
+#: ../admin/class-quiz-maker-admin.php:5058
 msgid "20% Extra Discount Coupon"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5092
+#: ../admin/class-quiz-maker-admin.php:5093
 #, php-format
 msgid "%1$s Mega Bundle %2$s (Quiz + Survey + Poll)"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5211
+#: ../admin/class-quiz-maker-admin.php:5212
 #, php-format
 msgid "Get the Pro Version of %s Quiz Maker%s – 20%% OFF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5212
+#: ../admin/class-quiz-maker-admin.php:5213
 msgid "Unlock advanced features + 30 day Money Back Guarantee"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5218
-#: ../admin/class-quiz-maker-admin.php:6190
+#: ../admin/class-quiz-maker-admin.php:5219
+#: ../admin/class-quiz-maker-admin.php:6191
+#: ../admin/class-quiz-maker-admin.php:6629
 msgid "Click to copy"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5227
+#: ../admin/class-quiz-maker-admin.php:5228
 msgid "Only"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5227
+#: ../admin/class-quiz-maker-admin.php:5228
 msgid "of 50 discounted licenses left"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5239
-#: ../admin/class-quiz-maker-admin.php:6621
-#: ../admin/class-quiz-maker-admin.php:6733
+#: ../admin/class-quiz-maker-admin.php:5240
+#: ../admin/class-quiz-maker-admin.php:6742
+#: ../admin/class-quiz-maker-admin.php:6854
 msgid "Upgrade Now"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5552
+#: ../admin/class-quiz-maker-admin.php:5553
 #: ../public/class-quiz-maker-public.php:193
-#: ../public/class-quiz-maker-public.php:8422
+#: ../public/class-quiz-maker-public.php:8535
 msgid "days"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5557
+#: ../admin/class-quiz-maker-admin.php:5558
 #: ../public/class-quiz-maker-public.php:195
-#: ../public/class-quiz-maker-public.php:8424
+#: ../public/class-quiz-maker-public.php:8537
 msgid "hours"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5562
+#: ../admin/class-quiz-maker-admin.php:5563
 #: ../public/class-quiz-maker-public.php:197
-#: ../public/class-quiz-maker-public.php:8426
+#: ../public/class-quiz-maker-public.php:8539
 msgid "minutes"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:5567
+#: ../admin/class-quiz-maker-admin.php:5568
 #: ../public/class-quiz-maker-public.php:199
-#: ../public/class-quiz-maker-public.php:8428
+#: ../public/class-quiz-maker-public.php:8541
 msgid "seconds"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6180
+#: ../admin/class-quiz-maker-admin.php:6181
 msgid "CHRISTMAS SPECIAL"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6186
+#: ../admin/class-quiz-maker-admin.php:6187
 msgid "Limited time offer"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6606
-#: ../admin/class-quiz-maker-admin.php:6613
-msgid "Halloween Sale"
+#: ../admin/class-quiz-maker-admin.php:6608
+msgid "Black Friday offer"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6613
-msgid "30% OFF"
+#: ../admin/class-quiz-maker-admin.php:6622
+msgid "Black Friday"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6614
-msgid "Unlock more with Pro."
+#: ../admin/class-quiz-maker-admin.php:6624
+msgid "33% OFF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6618
-msgid "Copy coupon code HALLOWEEN30"
+#: ../admin/class-quiz-maker-admin.php:6627
+msgid "Use code:"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6619
-#: ../admin/class-quiz-maker-admin.php:6731
-msgid "Use code"
+#: ../admin/class-quiz-maker-admin.php:6629
+#, php-format
+msgid "Copy coupon code %s"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6682
-#: ../admin/class-quiz-maker-admin.php:6791
-#: ../admin/class-quiz-maker-admin.php:7097
+#: ../admin/class-quiz-maker-admin.php:6632
+msgid "Get the Deal"
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:6691
+#: ../admin/class-quiz-maker-admin.php:6803
+#: ../admin/class-quiz-maker-admin.php:6912
+#: ../admin/class-quiz-maker-admin.php:7218
 msgid "Coupon code copied"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6728
+#: ../admin/class-quiz-maker-admin.php:6727
+#: ../admin/class-quiz-maker-admin.php:6734
+msgid "Halloween Sale"
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:6734
+msgid "30% OFF"
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:6735
+msgid "Unlock more with Pro."
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:6739
+msgid "Copy coupon code HALLOWEEN30"
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:6740
+#: ../admin/class-quiz-maker-admin.php:6852
+msgid "Use code"
+msgstr ""
+
+#: ../admin/class-quiz-maker-admin.php:6849
 msgid "20% OFF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6732
+#: ../admin/class-quiz-maker-admin.php:6853
 msgid "Copy coupon code SCHOOL20"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6842
+#: ../admin/class-quiz-maker-admin.php:6963
 #: ../pb_templates/quiz_maker_wpbvc.php:28 ../quiz-maker.php:156
 msgid "Quiz Maker by AYS"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6845
+#: ../admin/class-quiz-maker-admin.php:6966
 msgid "20% Off"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6846
-#: ../admin/class-quiz-maker-admin.php:6854
+#: ../admin/class-quiz-maker-admin.php:6967
+#: ../admin/class-quiz-maker-admin.php:6975
 msgid "Copy Coupon Code"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6862
+#: ../admin/class-quiz-maker-admin.php:6983
 msgid "Get Deal"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:6864
+#: ../admin/class-quiz-maker-admin.php:6985
 msgid "Close popup"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7236
+#: ../admin/class-quiz-maker-admin.php:7357
 msgid "General Information"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7243
+#: ../admin/class-quiz-maker-admin.php:7364
 msgid "Quiz Maker Information"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7253
+#: ../admin/class-quiz-maker-admin.php:7374
 #, php-format
 msgid "Create engaging quizzes, tests, and exams within a few minutes with the help of the WordPress Quiz Maker plugin. The Quiz Maker has a user-friendly interface and responsive design.%s With this plugin, you are free to add as many questions as needed with the following question types: %sRadio, Checkbox, Dropdown, Text, Short Text, Number, Date.%s In order, to activate Integrations, send Certificates via Email, or create Intervals for your quiz results you will need to download and install the Pro Versions of the WordPress Quiz plugin."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7279
+#: ../admin/class-quiz-maker-admin.php:7400
 msgid "Premium version"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7286
+#: ../admin/class-quiz-maker-admin.php:7407
 msgid "Premium versions' overview"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7293
+#: ../admin/class-quiz-maker-admin.php:7414
 #, php-format
 msgid "By activating the pro version, you will get all the features to strive your WordPress website’s quizzes to an advanced level.%sWith the WordPress Quiz plugin, it is easy to generate the quiz types like %sTrivia quiz, Assessment quiz, Personality test,  Multiple-choice quiz, Knowledge quiz, IQ test, Yes-or-no quiz, True-or-false quiz, This-or-that quiz(with images), Diagnostic quiz, Scored quiz, Buzzfeed quiz, Viral Quiz%s and etc.%sMotivate your visitors with Certificates and Advanced Leaderboards, prevent cheating during online exams with Timer-Based quizzes, earn money with Paid Quizzes."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7320
+#: ../admin/class-quiz-maker-admin.php:7441
 msgid "For more information:"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7321
+#: ../admin/class-quiz-maker-admin.php:7442
 msgid "YouTube video tutorials"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7322
+#: ../admin/class-quiz-maker-admin.php:7443
 #: ../admin/partials/dashboard/quiz-maker-dashboard-display.php:432
 msgid "Documentation"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7323
+#: ../admin/class-quiz-maker-admin.php:7444
 msgid "Quiz Maker plugin premium version"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7324
+#: ../admin/class-quiz-maker-admin.php:7445
 msgid "Quiz Maker plugin free demo"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7487
+#: ../admin/class-quiz-maker-admin.php:7608
 msgid "Message Variables"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7584
-#: ../admin/class-quiz-maker-admin.php:7631
-#: ../admin/class-quiz-maker-admin.php:7637
+#: ../admin/class-quiz-maker-admin.php:7705
+#: ../admin/class-quiz-maker-admin.php:7752
+#: ../admin/class-quiz-maker-admin.php:7758
 msgid "There was an error while performing your request."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7592
+#: ../admin/class-quiz-maker-admin.php:7713
 msgid "Plugin activation is disabled for you on this site."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7608
+#: ../admin/class-quiz-maker-admin.php:7729
 msgid "Plugin activated."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7610
+#: ../admin/class-quiz-maker-admin.php:7731
 msgid "Addon activated."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7616
+#: ../admin/class-quiz-maker-admin.php:7737
 msgid "Could not activate the plugin. Please activate it on the Plugins page."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7619
+#: ../admin/class-quiz-maker-admin.php:7740
 msgid "Could not activate the addon. Please activate it on the Plugins page."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7646
+#: ../admin/class-quiz-maker-admin.php:7767
 msgid "Could not install the plugin. Please download and install it manually."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7718
+#: ../admin/class-quiz-maker-admin.php:7839
 msgid "Plugin installed."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7730
+#: ../admin/class-quiz-maker-admin.php:7851
 msgid "Plugin installed and activated."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7730
+#: ../admin/class-quiz-maker-admin.php:7851
 msgid "Addon installed and activated."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7783
+#: ../admin/class-quiz-maker-admin.php:7904
 msgid "Fox LMS"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7784
+#: ../admin/class-quiz-maker-admin.php:7905
 msgid "Build and manage online courses directly on your WordPress site."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7785
+#: ../admin/class-quiz-maker-admin.php:7906
 msgid "With the FoxLMS plugin, you can create, sell, and organize courses, lessons, and quizzes, transforming your website into a dynamic e-learning platform."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7792
+#: ../admin/class-quiz-maker-admin.php:7913
 msgid "Poll Maker"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7793
+#: ../admin/class-quiz-maker-admin.php:7914
 msgid "Create amazing online polls for your WordPress website super easily."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7794
+#: ../admin/class-quiz-maker-admin.php:7915
 msgid "Build up various types of polls in a minute and get instant feedback on any topic or product."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7801
+#: ../admin/class-quiz-maker-admin.php:7922
 msgid "Survey Maker"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7802
+#: ../admin/class-quiz-maker-admin.php:7923
 msgid "Make amazing online surveys and get real-time feedback quickly and easily."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7803
+#: ../admin/class-quiz-maker-admin.php:7924
 msgid "Learn what your website visitors want, need, and expect with the help of Survey Maker. Build surveys without limiting your needs."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7810
+#: ../admin/class-quiz-maker-admin.php:7931
 msgid "Popup Box"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7811
+#: ../admin/class-quiz-maker-admin.php:7932
 msgid "Popup everything you want! Create informative and promotional popups all in one plugin."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7812
+#: ../admin/class-quiz-maker-admin.php:7933
 msgid "Attract your visitors and convert them into email subscribers and paying customers."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7828
+#: ../admin/class-quiz-maker-admin.php:7949
 msgid "Secure Copy Content Protection"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7829
+#: ../admin/class-quiz-maker-admin.php:7950
 msgid "Disable the right click, copy paste, content selection and copy shortcut keys on your website."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7830
+#: ../admin/class-quiz-maker-admin.php:7951
 msgid "Protect web content from being plagiarized. Prevent plagiarism from your website with this easy to use plugin."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7837
+#: ../admin/class-quiz-maker-admin.php:7958
 msgid "Personal Dictionary"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7838
+#: ../admin/class-quiz-maker-admin.php:7959
 msgid "Allow your students to create personal dictionary, study and memorize the words."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7839
+#: ../admin/class-quiz-maker-admin.php:7960
 msgid "Allow your users to create their own digital dictionaries and learn new words and terms as fastest as possible."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7931
+#: ../admin/class-quiz-maker-admin.php:8052
 msgid "Active"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7939
+#: ../admin/class-quiz-maker-admin.php:8060
 msgid "Inactive"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7942
+#: ../admin/class-quiz-maker-admin.php:8063
 msgid "Activate"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7953
+#: ../admin/class-quiz-maker-admin.php:8074
 msgid "Not Installed"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:7956
+#: ../admin/class-quiz-maker-admin.php:8077
 msgid "Install Plugin"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8022
+#: ../admin/class-quiz-maker-admin.php:8143
 msgid "WordPress.org"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8054
+#: ../admin/class-quiz-maker-admin.php:8175
 #, php-format
 msgid "You've got %s quiz results!"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8084
+#: ../admin/class-quiz-maker-admin.php:8205
 #: ../admin/partials/results/quiz-maker-all-reviews-display.php:28
 #: ../admin/partials/results/quiz-maker-results-display.php:35
 msgid "Export Results"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8086
+#: ../admin/class-quiz-maker-admin.php:8207
 #: ../admin/partials/features/quiz-maker-features-display.php:300
 #: ../admin/partials/features/quiz-maker-features-display.php:303
 msgid "Leaderboards"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8087
+#: ../admin/class-quiz-maker-admin.php:8208
 msgid "Send Email & Certificate"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8088
+#: ../admin/class-quiz-maker-admin.php:8209
 msgid "10+ Integrations"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8089
+#: ../admin/class-quiz-maker-admin.php:8210
 msgid "Premium Support"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8090
+#: ../admin/class-quiz-maker-admin.php:8211
 msgid "Personalize Result"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8091
+#: ../admin/class-quiz-maker-admin.php:8212
 msgid "Lifetime Usage"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8266
+#: ../admin/class-quiz-maker-admin.php:8387
 #: ../admin/partials/dashboard/quiz-maker-dashboard-display.php:68
 msgid "Create questions"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8268
+#: ../admin/class-quiz-maker-admin.php:8389
 msgid "Go to the Questions page and create your questions."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8269
+#: ../admin/class-quiz-maker-admin.php:8390
 msgid "Add Question"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8274
+#: ../admin/class-quiz-maker-admin.php:8395
 #: ../admin/partials/dashboard/quiz-maker-dashboard-display.php:74
 msgid "Create quiz"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8276
+#: ../admin/class-quiz-maker-admin.php:8397
 msgid "Go to the Quizzes page and click on Add New to create your first quiz."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8277
+#: ../admin/class-quiz-maker-admin.php:8398
 msgid "Add Quiz"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8284
+#: ../admin/class-quiz-maker-admin.php:8405
 msgid "After creating your questions insert them into a quiz by clicking on the \"Insert Questions\" button."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8290
+#: ../admin/class-quiz-maker-admin.php:8411
 #: ../admin/partials/dashboard/quiz-maker-dashboard-display.php:86
 msgid "Copy/paste shortcode"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8292
+#: ../admin/class-quiz-maker-admin.php:8413
 msgid "Copy the quiz shortcode and insert it into any post."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8293
+#: ../admin/class-quiz-maker-admin.php:8414
 msgid "Add new post"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8302
+#: ../admin/class-quiz-maker-admin.php:8423
 msgid "Create a Quiz with 4 Easy Steps"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8343
+#: ../admin/class-quiz-maker-admin.php:8464
 msgid "Learn more"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8378
-#: ../admin/class-quiz-maker-admin.php:8382
-#: ../admin/class-quiz-maker-admin.php:8400
-#: ../admin/class-quiz-maker-admin.php:8419
+#: ../admin/class-quiz-maker-admin.php:8499
+#: ../admin/class-quiz-maker-admin.php:8503
+#: ../admin/class-quiz-maker-admin.php:8521
+#: ../admin/class-quiz-maker-admin.php:8540
 #: ../includes/lists/class-quiz-maker-all-reviews-list-table.php:79
 #: ../includes/lists/class-quiz-maker-all-reviews-list-table.php:84
 #: ../includes/lists/class-quiz-maker-all-reviews-list-table.php:181
@@ -2066,30 +2094,30 @@ msgstr ""
 msgid "Something went wrong"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8406
+#: ../admin/class-quiz-maker-admin.php:8527
 msgid "Popup marked as closed."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8409
-#: ../admin/class-quiz-maker-admin.php:8428
+#: ../admin/class-quiz-maker-admin.php:8530
+#: ../admin/class-quiz-maker-admin.php:8549
 msgid "User not logged in."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8434
+#: ../admin/class-quiz-maker-admin.php:8555
 #: ../includes/class-quiz-maker-data.php:313
 #: ../public/class-quiz-maker-public.php:307
 #: ../public/class-quiz-maker-public.php:391
 msgid "Prev"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8435
+#: ../admin/class-quiz-maker-admin.php:8556
 #: ../includes/class-quiz-maker-data.php:314
 #: ../public/class-quiz-maker-public.php:319
 #: ../public/class-quiz-maker-public.php:403
 msgid "Finish"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8437
+#: ../admin/class-quiz-maker-admin.php:8558
 #: ../admin/partials/questions/actions/quiz-maker-questions-actions.php:430
 #: ../admin/partials/questions/actions/quiz-maker-questions-actions.php:1432
 #: ../admin/partials/questions/actions/quiz-maker-questions-categories-actions.php:153
@@ -2100,140 +2128,140 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8442
+#: ../admin/class-quiz-maker-admin.php:8563
 #: ../admin/partials/quizes/quiz-maker-quizes-display.php:941
 msgid "Pass Score"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8443
+#: ../admin/class-quiz-maker-admin.php:8564
 msgid "If you want to display the pass score on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab and set your desired value for the Pass Score option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8446
+#: ../admin/class-quiz-maker-admin.php:8567
 msgid "Conditions Message"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8447
+#: ../admin/class-quiz-maker-admin.php:8568
 msgid "If you want to display the conditional message on the Quiz Result page, then install the Conditional Results addon first․ Then, head to the Conditional Results addon and specify the conditions."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8450
+#: ../admin/class-quiz-maker-admin.php:8571
 msgid "Interval Message"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8451
+#: ../admin/class-quiz-maker-admin.php:8572
 msgid "If you want to display the interval message (the most relevant text based on the user’s answers) on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab, tick the Show interval message option and specify your desired texts for each Interval."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8454
+#: ../admin/class-quiz-maker-admin.php:8575
 msgid "Result Message"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8455
+#: ../admin/class-quiz-maker-admin.php:8576
 msgid "If you want to display the content you write for the Result Message option on the Quiz Result page, then go to the Quizzes > given quiz > Result Message option and specify the content there."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8458
+#: ../admin/class-quiz-maker-admin.php:8579
 msgid "WooCommerce Products"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8459
+#: ../admin/class-quiz-maker-admin.php:8580
 msgid "If you want to display the WooCommerce products on the Quiz Result page, first, install the WooCommerce plugin. Then, go to the Quizzes > given quiz > Results Settings Tab > Intervals option, and specify the WooCommerce products for intervals."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8462
+#: ../admin/class-quiz-maker-admin.php:8583
 msgid "Your Score"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8463
+#: ../admin/class-quiz-maker-admin.php:8584
 msgid "If you want to display the score on the Quiz Result page, then head to the Quizzes > given quiz > Results Settings Tab and disable the Hide Score option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8466
+#: ../admin/class-quiz-maker-admin.php:8587
 msgid "Average Score"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8467
+#: ../admin/class-quiz-maker-admin.php:8588
 msgid "If you want to display the Average Score on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab and enable the Show the statistical average option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8470
+#: ../admin/class-quiz-maker-admin.php:8591
 msgid "Social Buttons"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8471
+#: ../admin/class-quiz-maker-admin.php:8592
 msgid "If you want to display the social buttons on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab and enable the Show the Social buttons option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8474
+#: ../admin/class-quiz-maker-admin.php:8595
 msgid "Social Links"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8475
+#: ../admin/class-quiz-maker-admin.php:8596
 msgid "If you want to display the social links on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab and tick the Enable Social Media links option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8478
+#: ../admin/class-quiz-maker-admin.php:8599
 msgid "Progress Bar"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8479
+#: ../admin/class-quiz-maker-admin.php:8600
 msgid "If you want to display the progress bar on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab and tick the  Enable progress bar option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8482
+#: ../admin/class-quiz-maker-admin.php:8603
 msgid "Buttons"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8483
+#: ../admin/class-quiz-maker-admin.php:8604
 msgid "Note, that this refers to the Restart Quiz and Exit buttons. When the Chained Quiz addon is installed and active, the Next Quiz button will appear during the quiz, and the See Result button will be displayed at the end."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8486
+#: ../admin/class-quiz-maker-admin.php:8607
 msgid "Quiz Rate"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8487
+#: ../admin/class-quiz-maker-admin.php:8608
 msgid "If you want to display the quiz rate with stars on the Quiz Result page, then go to the Quizzes > given quiz > Results Settings Tab and tick the Enable quiz assessment option."
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8490
+#: ../admin/class-quiz-maker-admin.php:8611
 msgid "Download Quiz Result in PDF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8491
+#: ../admin/class-quiz-maker-admin.php:8612
 msgid " If you want the users to download the results from the Quiz Result page in PDF after completing the quiz, then go to the Quizzes > given quiz > Results Settings Tab > Show question results on the results page option and tick the Download Result Page in PDF suboption"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8564
+#: ../admin/class-quiz-maker-admin.php:8685
 msgid "Up to"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8566
+#: ../admin/class-quiz-maker-admin.php:8687
 msgid "OFF"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8571
+#: ../admin/class-quiz-maker-admin.php:8692
 msgid "#BLACKFRIDAY"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8572
+#: ../admin/class-quiz-maker-admin.php:8693
 msgid "MEGA"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8573
+#: ../admin/class-quiz-maker-admin.php:8694
 msgid "BUNDLE"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8575
+#: ../admin/class-quiz-maker-admin.php:8696
 msgid "BLACK FRIDAY OFFER"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8577
+#: ../admin/class-quiz-maker-admin.php:8698
 msgid "Get our exclusive plugins in one bundle"
 msgstr ""
 
-#: ../admin/class-quiz-maker-admin.php:8578
+#: ../admin/class-quiz-maker-admin.php:8699
 msgid "Get Mega Bundle"
 msgstr ""
 
@@ -5021,6 +5049,7 @@ msgstr ""
 #: ../admin/partials/settings/quiz-maker-settings.php:2499
 #: ../admin/partials/settings/quiz-maker-settings.php:2739
 #: ../admin/partials/settings/quiz-maker-settings.php:3162
+#, php-format
 msgid "For 100% leave blank"
 msgstr ""
 
@@ -6562,6 +6591,7 @@ msgid "Turn on warning"
 msgstr ""
 
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:5639
+#, php-format
 msgid "Enable this option and the timer color will be changed after the user completes 90% of the quiz."
 msgstr ""
 
@@ -10473,6 +10503,7 @@ msgid "How many users’ results will be shown in the leaderboard."
 msgstr ""
 
 #: ../admin/partials/settings/quiz-maker-settings.php:2731
+#, php-format
 msgid "The width of the Leaderboard box. It accepts only numeric values. For 100% leave it blank."
 msgstr ""
 
@@ -10555,6 +10586,7 @@ msgid "User Page results table columns"
 msgstr ""
 
 #: ../admin/partials/settings/quiz-maker-settings.php:3155
+#, php-format
 msgid "The width of the Flash Card. It accepts only numeric values. For 100% leave it blank."
 msgstr ""
 
@@ -12180,22 +12212,22 @@ msgid "Share Dialog"
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:192
-#: ../public/class-quiz-maker-public.php:8421
+#: ../public/class-quiz-maker-public.php:8534
 msgid "day"
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:194
-#: ../public/class-quiz-maker-public.php:8423
+#: ../public/class-quiz-maker-public.php:8536
 msgid "hour"
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:196
-#: ../public/class-quiz-maker-public.php:8425
+#: ../public/class-quiz-maker-public.php:8538
 msgid "minute"
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:198
-#: ../public/class-quiz-maker-public.php:8427
+#: ../public/class-quiz-maker-public.php:8540
 #: ../public/partials/class-quiz-maker-all-results-shortcode.php:289
 #: ../public/partials/class-quiz-maker-quiz-all-results-shortcode.php:202
 msgid "second"
@@ -12255,14 +12287,14 @@ msgid "Phone Number"
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:631
-#: ../public/class-quiz-maker-public.php:6593
+#: ../public/class-quiz-maker-public.php:6706
 #: ../public/partials/class-quiz-maker-extra-shortcode.php:1042
 msgid "Unknown"
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:654
-#: ../public/class-quiz-maker-public.php:6587
-#: ../public/class-quiz-maker-public.php:6616
+#: ../public/class-quiz-maker-public.php:6700
+#: ../public/class-quiz-maker-public.php:6729
 #: ../public/partials/class-quiz-maker-extra-shortcode.php:585
 msgid "Website"
 msgstr ""
@@ -12340,7 +12372,7 @@ msgid "The quiz has expired."
 msgstr ""
 
 #: ../public/class-quiz-maker-public.php:814
-#: ../public/class-quiz-maker-public.php:6096
+#: ../public/class-quiz-maker-public.php:6202
 msgid "You have already passed this quiz."
 msgstr ""
 
@@ -12412,62 +12444,64 @@ msgstr ""
 msgid "The quiz will be available soon."
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:5967
+#: ../public/class-quiz-maker-public.php:6058
+#: ../public/class-quiz-maker-public.php:6083
+#: ../public/class-quiz-maker-public.php:6102
 msgid "Invalid request"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:6645
+#: ../public/class-quiz-maker-public.php:6758
 msgid "Quiz link"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:7359
-#: ../public/class-quiz-maker-public.php:7442
+#: ../public/class-quiz-maker-public.php:7472
+#: ../public/class-quiz-maker-public.php:7555
 msgid "left"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:7759
+#: ../public/class-quiz-maker-public.php:7872
 #, php-format
 msgid "%s days"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:7765
+#: ../public/class-quiz-maker-public.php:7878
 #, php-format
 msgid "%s hours"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:7771
+#: ../public/class-quiz-maker-public.php:7884
 #, php-format
 msgid "%s minutes"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:7777
+#: ../public/class-quiz-maker-public.php:7890
 #, php-format
 msgid "%s seconds"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:8038
+#: ../public/class-quiz-maker-public.php:8151
 msgid "Rated"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:8256
-#: ../public/class-quiz-maker-public.php:8281
-#: ../public/class-quiz-maker-public.php:8289
+#: ../public/class-quiz-maker-public.php:8369
+#: ../public/class-quiz-maker-public.php:8394
+#: ../public/class-quiz-maker-public.php:8402
 msgid "Anonymous"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:8417
+#: ../public/class-quiz-maker-public.php:8530
 msgid "year"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:8418
+#: ../public/class-quiz-maker-public.php:8531
 msgid "years"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:8419
+#: ../public/class-quiz-maker-public.php:8532
 msgid "month"
 msgstr ""
 
-#: ../public/class-quiz-maker-public.php:8420
+#: ../public/class-quiz-maker-public.php:8533
 msgid "months"
 msgstr ""
 
@@ -12501,6 +12535,7 @@ msgid "Make a Suggestion"
 msgstr ""
 
 #: ../quiz-maker.php:182 ../quiz-maker.php:192 ../quiz-maker.php:205
+#, php-format
 msgid "Get 50% discount"
 msgstr ""
 
