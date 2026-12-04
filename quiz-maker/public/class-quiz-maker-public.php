@@ -659,6 +659,16 @@ class Quiz_Maker_Public
         $get_site_title = get_bloginfo('name');
         $get_site_description = get_bloginfo('description');
 
+        // Pass score
+        $quiz_pass_score_count = (isset( $options['pass_score'] ) && $options['pass_score'] != '') ? absint( intval( $options['pass_score'] ) ) : 0;
+        $quiz_enable_pass_score = (isset( $options['enable_pass_score'] ) && $options['enable_pass_score'] == 'on') || (!isset( $options['enable_pass_score'] ) && $quiz_pass_score_count > 0);
+        $quiz_pass_score_type = (isset( $options['quiz_pass_score_type'] ) && $options['quiz_pass_score_type'] != '') ? sanitize_text_field( $options['quiz_pass_score_type'] ) : 'percentage';
+
+        $quiz_pass_score_text = "";
+        if ( $quiz_enable_pass_score && $quiz_pass_score_count > 0 ) {
+            $quiz_pass_score_text = ( $quiz_pass_score_type == 'point' ) ? $quiz_pass_score_count : $quiz_pass_score_count . "%";
+        }
+
         // Quiz category title
         $quiz_category_title = "";
         $quiz_category_id = (isset( $quiz['quiz_category_id'] ) && $quiz['quiz_category_id'] != "") ? absint( $quiz['quiz_category_id'] ) : 0;
@@ -690,6 +700,7 @@ class Quiz_Maker_Public
             'site_title'                            => $get_site_title,
             'current_quiz_author_website_url'       => $current_quiz_author_website_url,
             'site_description'                      => $get_site_description,
+            'pass_score'                            => $quiz_pass_score_text,
         );
 
         return $message_data;
@@ -6764,6 +6775,12 @@ class Quiz_Maker_Public
                 $get_site_title = get_bloginfo('name');
                 $get_site_description = get_bloginfo('description');
 
+                // Pass score
+                $quiz_pass_score_text = "";
+                if ( $enable_pass_score && $pass_score_count > 0 ) {
+                    $quiz_pass_score_text = ( $quiz_pass_score_type == 'point' ) ? $pass_score_count : $pass_score_count . "%";
+                }
+
                 $quiz_category_title = "";
                 $quiz_category_id = (isset( $quiz['quiz_category_id'] ) && $quiz['quiz_category_id'] != "") ? absint( $quiz['quiz_category_id'] ) : 0;
                 if ( $quiz_category_id > 0 ) {
@@ -6772,66 +6789,67 @@ class Quiz_Maker_Public
                 }
                 
                 $message_data = array(
-                    'quiz_name'                                     => stripslashes($quiz['title']),
-                    'user_name'                                     => $ays_user_name,
-                    'user_email'                                    => $ays_user_email,
-                    'user_phone'                                    => $ays_user_phone,
-                    'score'                                         => $final_score . "%",
-                    'user_points'                                   => $correct_answered_count,
-                    'max_points'                                    => $quiz_weight,
-                    'current_date'                                  => date_i18n( get_option( 'date_format' ), strtotime( $end_date ) ),
-                    'results_by_cats'                               => $result_score_by_categories,
-                    'avg_score'                                     => $this->ays_get_average_of_scores($quiz_id) . "%",
-                    'avg_rate'                                      => round($this->ays_get_average_of_rates($quiz_id), 1),
-                    'user_pass_time'                                => $this->get_time_difference( $start_date, $end_date ),
-                    'quiz_time'                                     => $this->secondsToWords($options->timer),
-                    'user_corrects_count'                           => $corrects_count,
-                    'wrong_answers_count'                           => $wrong_answered_count,
-                    'skipped_questions_count'                       => $skipped_questions_count,
-                    'answered_questions_count'                      => $answered_questions_count,
-                    'score_by_answered_questions'                   => $score_by_answered_questions,
-                    'user_first_name'                               => $user_first_name,
-                    'user_last_name'                                => $user_last_name,
-                    'questions_count'                               => $questions_count,
-                    'only_wrong_answers_count'                      => $only_wrong_answers_count,
-                    'user_nickname'                                 => $user_nickname,
-                    'user_display_name'                             => $user_display_name,
-                    'user_wordpress_email'                          => $user_wordpress_email,
-                    'user_wordpress_roles'                          => $user_wordpress_roles,
-                    'user_wordpress_website'                        => $user_wordpress_website,
-                    'quiz_creation_date'                            => date_i18n( get_option( 'date_format' ), strtotime( $quiz_creation_date ) ),
-                    'current_quiz_author'                           => $current_quiz_author,
-                    'current_quiz_page_link'                        => $quiz_current_page_link_html,
-                    'current_user_ip'                               => $current_user_ip,
-                    'current_quiz_author_email'                     => $current_quiz_author_email,
-                    'current_quiz_author_nickname'                  => $current_quiz_author_nickname,
-                    'admin_email'                                   => $super_admin_email,
-                    'home_page_url'                                 => $wp_home_page_url,
-                    'quiz_id'                                       => $quiz_id,
-                    'user_id'                                       => $user_id,
-                    'current_quiz_question_categories_count'        => $current_quiz_question_categories_count,
-                    'site_title'                                    => $get_site_title,
-                    'current_quiz_author_website_url'               => $current_quiz_author_website_url,
-                    'site_description'                              => $get_site_description,
-                    'quiz_category_title'                           => $quiz_category_title,
+                    'quiz_name'                                 => stripslashes($quiz['title']),
+                    'user_name'                                 => $ays_user_name,
+                    'user_email'                                => $ays_user_email,
+                    'user_phone'                                => $ays_user_phone,
+                    'score'                                     => $final_score . "%",
+                    'user_points'                               => $correct_answered_count,
+                    'max_points'                                => $quiz_weight,
+                    'current_date'                              => date_i18n( get_option( 'date_format' ), strtotime( $end_date ) ),
+                    'results_by_cats'                           => $result_score_by_categories,
+                    'avg_score'                                 => $this->ays_get_average_of_scores($quiz_id) . "%",
+                    'avg_rate'                                  => round($this->ays_get_average_of_rates($quiz_id), 1),
+                    'user_pass_time'                            => $this->get_time_difference( $start_date, $end_date ),
+                    'quiz_time'                                 => $this->secondsToWords($options->timer),
+                    'user_corrects_count'                       => $corrects_count,
+                    'wrong_answers_count'                       => $wrong_answered_count,
+                    'skipped_questions_count'                   => $skipped_questions_count,
+                    'answered_questions_count'                  => $answered_questions_count,
+                    'score_by_answered_questions'               => $score_by_answered_questions,
+                    'user_first_name'                           => $user_first_name,
+                    'user_last_name'                            => $user_last_name,
+                    'questions_count'                           => $questions_count,
+                    'only_wrong_answers_count'                  => $only_wrong_answers_count,
+                    'user_nickname'                             => $user_nickname,
+                    'user_display_name'                         => $user_display_name,
+                    'user_wordpress_email'                      => $user_wordpress_email,
+                    'user_wordpress_roles'                      => $user_wordpress_roles,
+                    'user_wordpress_website'                    => $user_wordpress_website,
+                    'quiz_creation_date'                        => date_i18n( get_option( 'date_format' ), strtotime( $quiz_creation_date ) ),
+                    'current_quiz_author'                       => $current_quiz_author,
+                    'current_quiz_page_link'                    => $quiz_current_page_link_html,
+                    'current_user_ip'                           => $current_user_ip,
+                    'current_quiz_author_email'                 => $current_quiz_author_email,
+                    'current_quiz_author_nickname'              => $current_quiz_author_nickname,
+                    'admin_email'                               => $super_admin_email,
+                    'home_page_url'                             => $wp_home_page_url,
+                    'quiz_id'                                   => $quiz_id,
+                    'user_id'                                   => $user_id,
+                    'current_quiz_question_categories_count'    => $current_quiz_question_categories_count,
+                    'site_title'                                => $get_site_title,
+                    'current_quiz_author_website_url'           => $current_quiz_author_website_url,
+                    'site_description'                          => $get_site_description,
+                    'quiz_category_title'                       => $quiz_category_title,
+                    'pass_score'                                => $quiz_pass_score_text,
                 );
 
                 $data = array(
-                    'user_ip'                                       => $user_ip,
-                    'user_name'                                     => $ays_user_name,
-                    'user_email'                                    => $ays_user_email,
-                    'user_phone'                                    => $ays_user_phone,
-                    'start_date'                                    => esc_sql( $start_date ),
-                    'end_date'                                      => esc_sql( $end_date ),
-                    'answered'                                      => $correctness_and_answers,
-                    'score'                                         => $final_score,
-                    'user_explanation'                              => $user_explanation,
-                    'user_corrects_count'                           => $corrects_count,
-                    'questions_count'                               => $questions_count,
-                    'calc_method'                                   => $calculate_score,
-                    'user_points'                                   => $correct_answered_count,
-                    'max_points'                                    => $quiz_weight,
-                    'quiz_id'                                       => $quiz_id
+                    'user_ip'                                   => $user_ip,
+                    'user_name'                                 => $ays_user_name,
+                    'user_email'                                => $ays_user_email,
+                    'user_phone'                                => $ays_user_phone,
+                    'start_date'                                => esc_sql( $start_date ),
+                    'end_date'                                  => esc_sql( $end_date ),
+                    'answered'                                  => $correctness_and_answers,
+                    'score'                                     => $final_score,
+                    'user_explanation'                          => $user_explanation,
+                    'user_corrects_count'                       => $corrects_count,
+                    'questions_count'                           => $questions_count,
+                    'calc_method'                               => $calculate_score,
+                    'user_points'                               => $correct_answered_count,
+                    'max_points'                                => $quiz_weight,
+                    'quiz_id'                                   => $quiz_id
                 );
 
                 if( $is_training === true ){

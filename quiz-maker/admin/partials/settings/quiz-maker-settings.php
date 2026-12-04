@@ -4037,6 +4037,15 @@
                             </p>
                             <p class="vmessage">
                                 <strong>
+                                    <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%pass_score%%" />
+                                </strong>
+                                <span> - </span>
+                                <span style="font-size:18px;">
+                                    <?php echo esc_html__( "The pass score of the quiz (percentage or points, based on the Pass Score type)", 'quiz-maker'); ?>
+                                </span>
+                            </p>
+                            <p class="vmessage">
+                                <strong>
                                     <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%questions_count%%" />
                                 </strong>
                                 <span> - </span>

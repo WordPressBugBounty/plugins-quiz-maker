@@ -462,6 +462,7 @@ $quiz_message_vars = array(
     "%%avg_rate%%"                                      => __("Average Rate", 'quiz-maker'),
     "%%user_pass_time%%"                                => __("User passed time", 'quiz-maker'),
     "%%quiz_time%%"                                     => __("Quiz time", 'quiz-maker'),
+    "%%pass_score%%"                                    => __("Pass score", 'quiz-maker'),
     "%%avg_score_by_category%%"                         => __("Average score by the question category", 'quiz-maker'),
     "%%user_corrects_count%%"                           => __("Correct answers count", 'quiz-maker'),
     "%%wrong_answers_count%%"                           => __("Wrong answers count (skipped questions are included)", 'quiz-maker'),
