@@ -890,16 +890,17 @@ class Results_List_Table extends WP_List_Table{
     public function column_points( $item ) {
         $score = '-';
         if ( isset( $item['points'] ) && isset( $item['max_points'] ) ) {
-            if ( ! empty( $item['points'] ) && ! empty( $item['max_points'] ) ) {
-                $score = '<p>' . round( $item['points'], 2 ) . '/' . round( $item['max_points'], 2 ) . '</p>';
+            // 0 is a valid score, so check for a numeric value instead of empty()
+            if ( is_numeric( $item['points'] ) && ! empty( $item['max_points'] ) ) {
+                $score = '<p>' . round( floatval( $item['points'] ), 2 ) . '/' . round( floatval( $item['max_points'] ), 2 ) . '</p>';
             }
         } else {
             $options = json_decode( $item['options'], true );
             $points = isset( $options['user_points'] ) ? $options['user_points'] : false;
             $max_points = isset( $options['max_points'] ) ? $options['max_points'] : false;
             if ( $points !== false && $max_points !== false ) {
-                if ( ! empty( $points ) && ! empty( $max_points ) ) {
-                    $score = '<p>' . round( $points, 2 ) . '/' . round( $max_points, 2 ) . '</p>';
+                if ( is_numeric( $points ) && ! empty( $max_points ) ) {
+                    $score = '<p>' . round( floatval( $points ), 2 ) . '/' . round( floatval( $max_points ), 2 ) . '</p>';
                 }
             }
         }

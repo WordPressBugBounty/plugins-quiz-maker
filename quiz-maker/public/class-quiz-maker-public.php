@@ -559,7 +559,7 @@ class Quiz_Maker_Public
 
 
         // Quiz Timer
-        $quiz_timer = (isset( $options['timer'] ) && intval($options['timer']) != 0 && $options['timer'] != "") ? absint( sanitize_text_field( $options['timer'] ) ) : 100;
+        $quiz_timer = (isset( $options['timer'] ) && $options['timer'] != "" && intval($options['timer']) > 0) ? absint( sanitize_text_field( $options['timer'] ) ) : 100;
 
         // Quiz title
         $quiz_title = (isset( $quiz['title'] ) && $quiz['title'] != "") ? stripslashes($quiz['title']) : "";
@@ -2204,8 +2204,11 @@ class Quiz_Maker_Public
             if($after_timer_text == ""){
                 $empty_after_timer_text_class = " empty_after_timer_text ";
             }
+            // Only positive timer values are valid
+            $quiz_timer_seconds = (isset($options['timer']) && $options['timer'] != '' && intval($options['timer']) > 0) ? absint($options['timer']) : 100;
+
             $timer_row = "<section {$hide_timer_cont} class='ays_quiz_timer_container'>
-                <div class='ays-quiz-timer ". $quiz_message_before_timer_class ."' data-timer='" . $options['timer'] . "'>{$timer_text}</div>
+                <div class='ays-quiz-timer ". $quiz_message_before_timer_class ."' data-timer='" . esc_attr( $quiz_timer_seconds ) . "'>{$timer_text}</div>
                 <div class='ays-quiz-after-timer ".$empty_after_timer_text_class."'>{$after_timer_text}</div>
                 <hr style='height:1px;'>
             </section>";

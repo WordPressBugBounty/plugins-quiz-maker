@@ -2572,6 +2572,43 @@
             }
         });
 
+        // Accessibility: expose focusable answer boxes as radio/checkbox to screen readers
+        // (the native inputs are hidden with display:none, so they are not in the accessibility tree)
+        function aysQuizSyncAnswerA11y( fields ) {
+            fields.each(function(){
+                var field = $(this);
+                var input = field.children('input[type="radio"], input[type="checkbox"]').first();
+                if ( input.length === 0 ) {
+                    return;
+                }
+
+                field.attr('role', input.attr('type') === 'checkbox' ? 'checkbox' : 'radio');
+                field.attr('aria-checked', input.prop('checked') ? 'true' : 'false');
+
+                if ( ! field.attr('aria-label') ) {
+                    var labelText = $.trim( field.find('label[for="' + input.attr('id') + '"]').first().text() );
+                    if ( labelText === '' ) {
+                        labelText = $.trim( field.find('img').first().attr('alt') || '' );
+                    }
+                    if ( labelText !== '' ) {
+                        field.attr('aria-label', labelText);
+                    }
+                }
+            });
+        }
+
+        aysQuizSyncAnswerA11y( $(document).find('.ays-quiz-answers .ays-field.ays-quiz-keyboard-active') );
+
+        // Quizzes loaded later (popups, page builders) get the attributes on first focus
+        $(document).on('focusin', '.ays-quiz-answers .ays-field.ays-quiz-keyboard-active', function(){
+            aysQuizSyncAnswerA11y( $(this) );
+        });
+
+        $(document).on('change', '.ays-quiz-answers .ays-field.ays-quiz-keyboard-active > input[type="radio"], .ays-quiz-answers .ays-field.ays-quiz-keyboard-active > input[type="checkbox"]', function(){
+            // Radio buttons of the same question uncheck each other, so refresh the whole answers box
+            aysQuizSyncAnswerA11y( $(this).closest('.ays-quiz-answers').find('.ays-field.ays-quiz-keyboard-active') );
+        });
+
         $(document).on('keydown', function(e) {
             var keyboardBox = $(document).find(".ays-quiz-container.ays-quiz-keyboard-active");
 

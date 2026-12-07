@@ -4879,7 +4879,7 @@ msgid "Publish"
 msgstr ""
 
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:1870
-msgid "Start page detials"
+msgid "Start page details"
 msgstr ""
 
 #: ../admin/partials/quizes/actions/quiz-maker-quizes-actions.php:1878

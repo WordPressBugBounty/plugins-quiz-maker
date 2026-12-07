@@ -1529,7 +1529,8 @@ class Quizes_List_Table extends WP_List_Table{
             
             $options['autofill_user_data'] = ( isset( $_POST['ays_autofill_user_data'] ) && sanitize_text_field( $_POST['ays_autofill_user_data'] ) == 'on' ) ? 'on' : 'off';
             
-            if( isset( $_POST['ays_quiz_timer'] ) && intval($_POST['ays_quiz_timer']) != 0 ){
+            // Only positive values are valid; zero or negative values fall back to the default
+            if( isset( $_POST['ays_quiz_timer'] ) && intval( sanitize_text_field( $_POST['ays_quiz_timer'] ) ) > 0 ){
                 $options['timer'] = absint( sanitize_text_field( $_POST['ays_quiz_timer'] ) );
             }else{
                 $options['timer'] = 100;

@@ -3838,7 +3838,7 @@ class Quiz_Maker_Admin
                     // if( $this->get_max_id('quizes') > 1 ){
                         // $this->ays_quiz_back_to_school_banner_2026($ays_quiz_ishmar);
                         // $this->ays_quiz_halloween_sale_banner_2026($ays_quiz_ishmar);
-                        $this->ays_quiz_black_friday_sale_banner_2026($ays_quiz_ishmar);
+                        // $this->ays_quiz_black_friday_sale_banner_2026($ays_quiz_ishmar);
                         // $this->ays_quiz_footer_sale_banner_2026($ays_quiz_ishmar);
                         // $this->ays_quiz_black_friday_message($ays_quiz_ishmar);
                         // $this->ays_quiz_new_halloween_bundle_message_2025($ays_quiz_ishmar);

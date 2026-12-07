@@ -3,8 +3,8 @@ Contributors: ays-pro
 Donate link: https://quiz-plugin.com/pricing/
 Tags:  exam, quiz, quizzes, education, quiz maker
 Requires at least: 4.0
-Tested up to: 7.1
-Stable tag: 6.7.2.2
+Tested up to: 7.2
+Stable tag: 6.7.2.3
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -23,22 +23,24 @@ QUIZ MAKER plugin allows you to make an unlimited number of Quizzes, Exams and T
 
 https://www.youtube.com/watch?v=oKPOdbZahK0
 
-[Quiz Maker](https://quiz-plugin.com/pricing/?utm_source=wporg&utm_medium=free&utm_campaign=wordpress-quiz-plugin) is a powerful WordPress quiz plugin that helps you create interactive quizzes, online exams, personality tests, trivia quizzes, knowledge tests, IQ quizzes, true-or-false quizzes, yes-or-no quizzes, BuzzFeed-style quizzes, and more. Create questions, choose question types, customize the design, and publish engaging quizzes on your website in just a few minutes.
+[Quiz Maker](https://quiz-plugin.com/?utm_source=wporg&utm_medium=free&utm_campaign=wordpress-quiz-plugin) is a powerful WordPress quiz plugin that helps you create interactive quizzes, online exams, personality tests, trivia quizzes, knowledge tests, IQ quizzes, true-or-false quizzes, yes-or-no quizzes, BuzzFeed-style quizzes, and more. Create questions, choose question types, customize the design, and publish engaging quizzes on your website in just a few minutes.
 
-There are 7+ types of questions available to use:
+There are 10+ types of questions available to use:
 
 **Radio** - a multiple-choice question(MCQ) with one right answer.
 **Checkbox** - a multiple-choice question(MCQ) with more than one right answer.
 **Dropdown** - a multiple-choice question(MCQ) with one right answer presented in a form of a dropdown list.
 **Text** - a question that needs to be answered by typing in.
-**Short text** - a question that needs to be answered by typing in shortly.
+**Short Text** - a question that needs to be answered by typing in shortly.
 **Number** - a question that needs to be answered by typing in a number.
 **Date** - a question that needs to be answered by picking a date.
-**Banner (HTML)** - show an informational message that doesn't need a response.
-**Fill in the Blank** - ask to complete sentences by adding missing words.
+**Info Banner** - show an informational message that doesn't need a response.
+**Fill in the Blanks** - ask to complete sentences by adding missing words.
 **Fill in the blanks (Dropdown)** - ask users to complete sentences by selecting missing words from dropdown lists.
 **Matching** - ask to connect items from two lists.
 **Ranking** - ask users to arrange the options in the correct order.
+**True/False** - ask users to choose whether a statement is true or false.
+**Upload File** - let users upload a file as their answer.
 
 [Example quiz with question types](https://quiz-plugin.com/quiz-with-different-question-types)
 
@@ -104,7 +106,7 @@ Here are presented some of those settings:
 
 * Randomize questions  
 * Randomize answers
-* Question bank - Example: insert 100 questions in the quiz and then enable and set this option 20. Every time the plugin will get 20 questions from 100 randomly.
+* Question bank - Randomly select a set number of questions for each attempt. For example, if you add 100 questions to a quiz, you can show 20 at random.
 * Buttons text - change the buttons texts of your quizzes by going to the **General Settings** page 
 * Schedule - Arrange your quiz to be available for your users at a certain time.
 * Show answers and explanation - Write an explanation for each question separately and display them when the user answers it.
@@ -198,13 +200,16 @@ The privacy policy can be found at this URL https://ipinfo.io/privacy-policy
 *   Unlimited Questions
 *   Question weight/points
 *   Answer weight/points
-*   Intervals (Conditional result messages)
+*   Intervals (Score-based Conditional result messages)
 *   Results sheet
 *   Question Image
+*   Answers Image
 *   Quiz styles(width, height, color, background etc.)
 *   Question bank
 *   Randomize questions
 *   Randomize answers
+*   Schedule quiz
+*   Password protection(with one shared password)
 *   Only for logged in users option
 *   Show correct answers
 *   Text for right/wrong answers
@@ -220,40 +225,39 @@ The privacy policy can be found at this URL https://ipinfo.io/privacy-policy
 *   Export and import questions
 *   Export results to CSV
 *   User location
-*   Image answers
 *   Multi-page quiz
 *   Advanced question bank (by categories)
 *   Send email to user
 *   Send email to admin
-*   Result text according to result (according to percent)
+*   Summary Emails
 *   Results with charts
 *   Quiz with a certificate
 *   Manual Grading
 *   Custom Attributes 
 *   Quiz Widget
 *   Copy content protection
-*   Schedule quiz
 *   User page shortcode
 *   Email configuration
+*   Password protection
 *   Flash Card shortcode
 *   [Personality quiz](https://ays-pro.com/blog/how-to-create-a-personality-test-in-wordpress)
 *   Leaderboards
-*   Password protected quiz
 *   Make questions required
 *   Frontend Statistics
 *   User Dashboard
+*   Save and Resume
 *   Frontend Request
 *   Track Users
 *   Popup Quiz
 *   Chained Quiz
 *   Conditional Results
-*   ChatGPT Question Builder 
+*   AI Question Builder 
 *   15+ Integrations
 *   More on the way ...
 
 **Connect with your Favorite Tools and Plugins** ([Pro feature](https://quiz-plugin.com/pricing/?utm_source=wporg&utm_medium=free&utm_campaign=favorite-tools-and-plugins))
 
-PayPal integration (paid quiz), Stripe integration (paid quiz), Mailchimp integration, Campaign Monitor integration, Zapier integration, Slack integration, Recaptcha integration, ActiveCampaign integration, Mad Mimi integration, ConvertKit integration, GetResponse integration, Sendinblue integration, MailerLite integration, Mailpoet integration, WooCommerce integration, Easy Digital Downloads integration, GamiPress integration, MyCred integration.
+PayPal integration (paid quiz), Stripe integration (paid quiz), Razorpay integration (paid quiz), Mailchimp integration, Campaign Monitor integration, Zapier integration, Slack integration, Recaptcha integration, ActiveCampaign integration, ConvertKit integration, GetResponse integration, Brevo integration, MailerLite integration, Mailpoet integration, WooCommerce integration, Easy Digital Downloads integration, GamiPress integration, MyCred integration, Google sheet Integration, MCP Integration.
 
 *[How to upgrade Free to Pro version Without losing your data?](https://quiz-plugin.com/docs/plugin-setup-and-installation/)
 
@@ -373,15 +377,22 @@ Creating a quiz with Quiz Maker is so easy that, you can have a full quiz or an 
 
 = How many types of questions are there? =
 
-There are 7 types of questions available to use:
+There are 14 types of questions available to use:
 
 * Radio
 * Checkbox
 * Dropdown
 * Text
-* Short text
+* Short Text
 * Number
 * Date
+* True/False
+* Info Banner
+* Fill in the Blanks
+* Dropdown Fill in the Blanks
+* Matching
+* Ranking
+* Upload File
 
 It is essential to mention that you can **add media** to your fully customizable questions no matter the type you chose. Check out [demo of Quiz With Different Question Types](https://quiz-plugin.com/quiz-with-different-question-types). It combines all types of questions this WordPress quiz plugin offers.
 
@@ -395,9 +406,11 @@ Anyway, it is relevant to mention that there are cases when the hosting provider
 
 Of course, you can! This WordPress questionnaire plugin is fully translatable. You can make use of the [Loco Translate WordPress plugin](https://wordpress.org/plugins/loco-translate) which is trusted by hundreds of our clients. Furthermore, you can take a look at the following [useful article](https://wplang.org/translate-theme-plugin/#2) for further information.
 
-= Why should I buy the PRO package? =
+= What do I get with a paid Quiz Maker plan? =
 
-There are plenty of reasons! Firstly, you can create **advanced level quizzes and exams** with the dozens of available functions of the Premium versions. But most importantly, the Premium versions provide **Support** and **Update**. Check out the [changelog of the quiz plugin](https://quiz-plugin.com/changelog-for-quiz-maker/) and see the frequency of updates and added options on each update. It is important to mention, that all suggestions are welcomed. Hence, feel free to share your valuable feedback with us anytime.
+Paid plans add features such as certificates, manual grading, Save and Resume, and the ability to sell quizzes with PayPal or Stripe. Quiz Maker offers three paid plans: Basic, Growth, and Advanced. [Compare plans](https://quiz-plugin.com/pricing/) to see which features are included in each plan.
+
+For new features, improvements, and fixes, see the [Quiz Maker Pro changelog](https://quiz-plugin.com/changelog-for-quiz-maker/).
 
 = Is there any documentation or user guide? =
 
@@ -407,9 +420,13 @@ Sure! Check out the following [User Manual](https://quiz-plugin.com/docs/) to fi
 
 With just one hit! All you need to click on the **Upgrade** button instead of the *Deactivate* one while deactivating the plugin. It will save all the data (quizzes, questions, results, etc ) of the quiz plugin. Look into the following [update guide](https://ays-pro.com/how-to-update-upgrade-ays-pro-plugins) for detailed information.
 
-= Can I create a personality quiz(Pro)? =
+= Can I create a keyword-based personality quiz? =
 
-Sure, you can! Firstly, please note that you need to have a [Premium version of the plugin](https://quiz-plugin.com/pricing/?utm_source=wporg&utm_medium=free&utm_campaign=personality-quiz-faq-question) to create a personality test on your WordPress website. You need to assign keywords to your answers in the first place such as A, B, C, D, and etc. Then, you need to type in keyword-based result messages such as *A - Absolutely perfect! Keep it up,  B - Nice shot! Keep it going and so on.* At the end of the test, each user will see the most fitting result text based on the majority of the chosen answers. For more information go through [How to create a Personality Test in WordPress - Step-by-step Guide](https://ays-pro.com/blog/how-to-create-a-personality-test-in-wordpress) in our blog.
+Yes. Keyword-based personality quizzes are available starting with the [Basic plan](https://quiz-plugin.com/pricing/?utm_source=wporg&utm_medium=free&utm_campaign=personality-quiz-faq-question).
+
+Assign a keyword, such as Explorer or Planner, to each answer option. Then write a result message for each keyword in the Results Settings tab. When someone finishes the quiz, Quiz Maker displays the message for the keyword that appears most often in their selected answers.
+
+For step-by-step instructions, see [How to Create a Personality Quiz](https://quiz-plugin.com/how-to-create-a-personality-quiz/).
 
 = Can I send certificates after the quiz completed(Pro)? =
 
@@ -419,10 +436,17 @@ Yes, you can do that so easily and effortlessly with our best WordPress quiz plu
 
 We thought about the **lead generation** of your company, as well! This super-effective method can **skyrocket your email lists** in few days. Our WordPress exam plugin allows you to hide the result of the user and send it to them via email. To achieve that, please go to the *Results Settings* tab of the given quiz and activate the *Hide score* option. Then, go to the *User Data* tab and activate the *Information form*, and drag-and-drop the *Email* field from the available field to the active one in order to ask for an email address from your quiz takers before or after the test. As a final step, go to the *Email & Certificate* tab and activate the *Send email to user* option. Make use of **Message variables** to include user info in the email content.
 
-= Can I create paid quizzes(Pro)? =
+= Can I create paid quizzes? (Pro)=
 
-Want to make money with the **trivia quiz** you have created just now? We will make it happen! All you need is to connect the plugin to your **PayPal account**, choose the **payment type** and enter your preferred **amount** and the **currency**. There are two payment types to choose from - *Lifetime payment and Onetime payment*. 
-*The Lifetime payment* means that the user will pay once at first and will have access to the given quiz any time starting from that moment, while the *Onetime payment* means that the user needs to pay each time individually for having access to the quiz.
+Yes. You can sell access to your quizzes with any paid Quiz Maker plan. The available payment options depend on your plan:
+
+* **Basic** includes PayPal and Stripe.
+* **Growth** adds WooCommerce and Easy Digital Downloads.
+* **Advanced** adds Razorpay.
+
+Depending on your payment setup, you can charge users before they start the quiz (prepay) or after they finish it to unlock their results (postpay).
+
+[Compare plans](https://quiz-plugin.com/pricing/) or [learn more about quiz payments](https://quiz-plugin.com/features/payments/).
 
 = How to add Mathematical equations into questions? =
 
@@ -430,6 +454,14 @@ Do you wonder how to create a Math Quiz with hard mathematical equations in Word
 For example, to add a squared symbol, you need to write down the following sign ^2. (do not forget to insert $ character to mark the beginning and ending).
 
 == Changelog ==
+
+= 6.7.2.3 ( Dec 07, 2026 ) =
+* Tested: Compatible up to WordPress 7.2
+* Fixed: Answer options were not announced as radio buttons or checkboxes by screen readers
+* Fixed: Negative timer value submitted the quiz immediately
+* Fixed: Points column showed a dash for 0 points on the Results page
+* Fixed: Hide score option did not hide the score in the progress bar
+* Fixed: Typo in the Start page details title
 
 = 6.7.2.2 ( Dec 04, 2026 ) =
 * Added: Pass score message variable

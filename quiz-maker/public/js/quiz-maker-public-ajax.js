@@ -1900,8 +1900,18 @@
         setTimeout(function () {
             form.find('p.ays_score').addClass('tada');
         }, 500);
+        // Hide score: do not reveal the score in the progress bar either
+        var quizHideScore = (myOptions.hide_score && myOptions.hide_score == 'on') ? true : false;
+        if ( quizHideScore ) {
+            form.find('.ays-progress-value').text('');
+        }
+
         var numberOfPercent = 0;
         var percentAnimate = setInterval(function(){
+            if ( quizHideScore ) {
+                clearInterval(percentAnimate);
+                return;
+            }
             if(typeof quizScore == 'number'){
                 form.find('.ays-progress-value').text(numberOfPercent + "%");
                 if(numberOfPercent == quizScore){

@@ -1868,7 +1868,7 @@ $calculate_score = (isset($options['calculate_score']) && $options['calculate_sc
                 <div class="ays-quiz-separate-tab ays-quiz-accordion-options-main-container" data-collapsed="false">
                     <div class="ays-quiz-accordion-container">
                         <?php echo wp_kses($quiz_accordion_svg_html, $quiz_allowed_html); ?>
-                        <p class="ays-subtitle"><?php echo esc_html__('Start page detials','quiz-maker'); ?></p>
+                        <p class="ays-subtitle"><?php echo esc_html__('Start page details','quiz-maker'); ?></p>
                     </div>
                     <hr class="ays-quiz-bolder-hr"/>
                     <div class="ays-quiz-accordion-options-box">
@@ -5532,7 +5532,7 @@ $calculate_score = (isset($options['calculate_score']) && $options['calculate_sc
                                         </div>
                                         <div class="col-sm-9">
                                             <input type="number" name="ays_quiz_timer" id="ays_quiz_timer"
-                                                   class="ays-text-input"
+                                                   class="ays-text-input" min="1" step="1"
                                                    value="<?php echo esc_attr($timer); ?>"/>
                                             <p class="ays-important-note"><span><?php echo esc_html__('Note','quiz-maker')?>!!</span> <?php echo esc_html__('After timer finished countdowning, quiz will be submitted automatically.','quiz-maker')?></p>
                                         </div>
