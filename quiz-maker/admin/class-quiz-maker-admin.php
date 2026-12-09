@@ -1435,6 +1435,7 @@ class Quiz_Maker_Admin
         $quick_quiz_enable_custom_texts_for_buttons             = 'off';
         $quick_quiz_show_quiz_title                             = 'on';
         $quick_quiz_show_quiz_desc                              = 'on';
+        $quick_quiz_show_quiz_image                             = 'on';
         $quick_quiz_show_questions_explanation                  = 'on_results_page';
         $quick_quiz_show_questions_numbering                    = 'none';
         $quick_quiz_show_answers_numbering                      = 'none';
@@ -1861,6 +1862,9 @@ class Quiz_Maker_Admin
             // Show quiz head information / Show Description
             $quick_quiz_show_quiz_desc = (isset( $_REQUEST['ays_quick_quiz_show_quiz_desc'] ) && $_REQUEST['ays_quick_quiz_show_quiz_desc'] == "on") ? stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_show_quiz_desc'] ) ) : "off";
 
+            // Show quiz image
+            $quick_quiz_show_quiz_image = (isset( $_REQUEST['ays_quick_quiz_show_quiz_image'] ) && $_REQUEST['ays_quick_quiz_show_quiz_image'] == "on") ? stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_show_quiz_image'] ) ) : "off";
+
             // Display score
             $quick_quiz_display_score = (isset( $_REQUEST['ays_quick_quiz_display_score'] ) && $_REQUEST['ays_quick_quiz_display_score'] != "") ? stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_display_score'] ) ) : "by_percantage";
 
@@ -2174,6 +2178,7 @@ class Quiz_Maker_Admin
             ),
             'show_quiz_title'                                   => $quick_quiz_show_quiz_title,
             'show_quiz_desc'                                    => $quick_quiz_show_quiz_desc,
+            'show_quiz_image'                                   => $quick_quiz_show_quiz_image,
             'show_login_form'                                   => $quick_quiz_show_login_form,
             'mobile_max_width'                                  => '',
             'limit_users_by'                                    => $quick_quiz_limit_users_by,
@@ -7900,40 +7905,40 @@ class Quiz_Maker_Admin
 
         $plugins_array = array(
             'fox-lms/fox-lms.php'        => array(
-                'icon'        => $images_url . 'icon-fox-lms-128x128.png',
-                'name'        => __( 'Fox LMS', 'quiz-maker' ),
-                'desc'        => __( 'Build and manage online courses directly on your WordPress site.', 'quiz-maker' ),
-                'desc_hidden' => __( 'With the FoxLMS plugin, you can create, sell, and organize courses, lessons, and quizzes, transforming your website into a dynamic e-learning platform.', 'quiz-maker' ),
-                'wporg'       => 'https://wordpress.org/plugins/fox-lms/',
-                'buy_now'     => 'https://foxlms.com/pricing/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=fox-lms-our-products-page',
-                'url'         => $plugin_url_arr['fox-lms'],
+                'icon'          => $images_url . 'icon-fox-lms-128x128.png',
+                'name'          => __( 'Fox LMS', 'quiz-maker' ),
+                'desc'          => __( 'Build and manage online courses directly on your WordPress site.', 'quiz-maker' ),
+                'desc_hidden'   => __( 'With the FoxLMS plugin, you can create, sell, and organize courses, lessons, and quizzes, transforming your website into a dynamic e-learning platform.', 'quiz-maker' ),
+                'wporg'         => 'https://wordpress.org/plugins/fox-lms/',
+                'buy_now'       => 'https://foxlms.com/pricing/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=fox-lms-our-products-page',
+                'url'           => $plugin_url_arr['fox-lms'],
             ),
            'poll-maker/poll-maker-ays.php'        => array(
-                'icon'        => $images_url . 'icon-poll-128x128.png',
-                'name'        => __( 'Poll Maker', 'quiz-maker' ),
-                'desc'        => __( 'Create amazing online polls for your WordPress website super easily.', 'quiz-maker' ),
-                'desc_hidden' => __( 'Build up various types of polls in a minute and get instant feedback on any topic or product.', 'quiz-maker' ),
-                'wporg'       => 'https://wordpress.org/plugins/poll-maker/',
-                'buy_now'     => 'https://ays-pro.com/wordpress/poll-maker/',
-                'url'         => $plugin_url_arr['poll-maker'],
+                'icon'          => $images_url . 'icon-poll-128x128.png',
+                'name'          => __( 'Poll Maker', 'quiz-maker' ),
+                'desc'          => __( 'Create amazing online polls for your WordPress website super easily.', 'quiz-maker' ),
+                'desc_hidden'   => __( 'Build up various types of polls in a minute and get instant feedback on any topic or product.', 'quiz-maker' ),
+                'wporg'         => 'https://wordpress.org/plugins/poll-maker/',
+                'buy_now'       => 'https://ays-pro.com/wordpress/poll-maker/',
+                'url'           => $plugin_url_arr['poll-maker'],
             ),
             'survey-maker/survey-maker.php'        => array(
-                'icon'        => $images_url . 'icon-survey-128x128.png',
-                'name'        => __( 'Survey Maker', 'quiz-maker' ),
-                'desc'        => __( 'Make amazing online surveys and get real-time feedback quickly and easily.', 'quiz-maker' ),
-                'desc_hidden' => __( 'Learn what your website visitors want, need, and expect with the help of Survey Maker. Build surveys without limiting your needs.', 'quiz-maker' ),
-                'wporg'       => 'https://wordpress.org/plugins/survey-maker/',
-                'buy_now'     => 'https://ays-pro.com/wordpress/survey-maker',
-                'url'         => $plugin_url_arr['survey-maker'],
+                'icon'          => $images_url . 'icon-survey-128x128.png',
+                'name'          => __( 'Survey Maker', 'quiz-maker' ),
+                'desc'          => __( 'Make amazing online surveys and get real-time feedback quickly and easily.', 'quiz-maker' ),
+                'desc_hidden'   => __( 'Learn what your website visitors want, need, and expect with the help of Survey Maker. Build surveys without limiting your needs.', 'quiz-maker' ),
+                'wporg'         => 'https://wordpress.org/plugins/survey-maker/',
+                'buy_now'       => 'https://ays-pro.com/wordpress/survey-maker',
+                'url'           => $plugin_url_arr['survey-maker'],
             ),
             'ays-popup-box/ays-pb.php'        => array(
-                'icon'        => $images_url . 'icon-popup-128x128.png',
-                'name'        => __( 'Popup Box', 'quiz-maker' ),
-                'desc'        => __( 'Popup everything you want! Create informative and promotional popups all in one plugin.', 'quiz-maker' ),
-                'desc_hidden' => __( 'Attract your visitors and convert them into email subscribers and paying customers.', 'quiz-maker' ),
-                'wporg'       => 'https://wordpress.org/plugins/ays-popup-box/',
-                'buy_now'     => 'https://ays-pro.com/wordpress/popup-box/',
-                'url'         => $plugin_url_arr['ays-popup-box'],
+                'icon'          => $images_url . 'icon-popup-128x128.png',
+                'name'          => __( 'Popup Box', 'quiz-maker' ),
+                'desc'          => __( 'Popup everything you want! Create informative and promotional popups all in one plugin.', 'quiz-maker' ),
+                'desc_hidden'   => __( 'Attract your visitors and convert them into email subscribers and paying customers.', 'quiz-maker' ),
+                'wporg'         => 'https://wordpress.org/plugins/ays-popup-box/',
+                'buy_now'       => 'https://ays-pro.com/wordpress/popup-box/',
+                'url'           => $plugin_url_arr['ays-popup-box'],
             ),
             // 'gallery-photo-gallery/gallery-photo-gallery.php'        => array(
             //     'icon'        => $images_url . 'icon-gallery-128x128.jpg',
@@ -7945,29 +7950,29 @@ class Quiz_Maker_Admin
             //     'url'         => $plugin_url_arr['gallery-photo-gallery'],
             // ),
             'secure-copy-content-protection/secure-copy-content-protection.php'        => array(
-                'icon'        => $images_url . 'icon-sccp-128x128.png',
-                'name'        => __( 'Secure Copy Content Protection', 'quiz-maker' ),
-                'desc'        => __( 'Disable the right click, copy paste, content selection and copy shortcut keys on your website.', 'quiz-maker' ),
-                'desc_hidden' => __( 'Protect web content from being plagiarized. Prevent plagiarism from your website with this easy to use plugin.', 'quiz-maker' ),
-                'wporg'       => 'https://wordpress.org/plugins/secure-copy-content-protection/',
-                'buy_now'     => 'https://ays-pro.com/wordpress/secure-copy-content-protection/',
-                'url'         => $plugin_url_arr['secure-copy-content-protection'],
+                'icon'          => $images_url . 'icon-sccp-128x128.png',
+                'name'          => __( 'Secure Copy Content Protection', 'quiz-maker' ),
+                'desc'          => __( 'Disable the right click, copy paste, content selection and copy shortcut keys on your website.', 'quiz-maker' ),
+                'desc_hidden'   => __( 'Protect web content from being plagiarized. Prevent plagiarism from your website with this easy to use plugin.', 'quiz-maker' ),
+                'wporg'         => 'https://wordpress.org/plugins/secure-copy-content-protection/',
+                'buy_now'       => 'https://ays-pro.com/wordpress/secure-copy-content-protection/',
+                'url'           => $plugin_url_arr['secure-copy-content-protection'],
             ),
             'personal-dictionary/personal-dictionary.php'        => array(
-                'icon'        => $images_url . 'pd-logo-128x128.png',
-                'name'        => __( 'Personal Dictionary', 'quiz-maker' ),
-                'desc'        => __( 'Allow your students to create personal dictionary, study and memorize the words.', 'quiz-maker' ),
-                'desc_hidden' => __( 'Allow your users to create their own digital dictionaries and learn new words and terms as fastest as possible.', 'quiz-maker' ),
-                'wporg'       => 'https://wordpress.org/plugins/personal-dictionary/',
-                'buy_now'     => 'https://ays-pro.com/wordpress/personal-dictionary/',
-                'url'         => $plugin_url_arr['personal-dictionary'],
+                'icon'          => $images_url . 'pd-logo-128x128.png',
+                'name'          => __( 'Personal Dictionary', 'quiz-maker' ),
+                'desc'          => __( 'Allow your students to create personal dictionary, study and memorize the words.', 'quiz-maker' ),
+                'desc_hidden'   => __( 'Allow your users to create their own digital dictionaries and learn new words and terms as fastest as possible.', 'quiz-maker' ),
+                'wporg'         => 'https://wordpress.org/plugins/personal-dictionary/',
+                'buy_now'       => 'https://ays-pro.com/wordpress/personal-dictionary/',
+                'url'           => $plugin_url_arr['personal-dictionary'],
                 // 'pro'   => array(
-                //     'plug' => '',
-                //     'icon' => '',
-                //     'name' => '',
-                //     'desc' => '',
-                //     'url'  => '',
-                //     'act'  => 'go-to-url',
+                //     'plug'   => '',
+                //     'icon'   => '',
+                //     'name'   => '',
+                //     'desc'   => '',
+                //     'url'    => '',
+                //     'act'    => 'go-to-url',
                 // ),
             ),
         );
