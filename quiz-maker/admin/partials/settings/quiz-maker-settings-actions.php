@@ -155,10 +155,10 @@ class Quiz_Maker_Settings_Actions {
             $ays_quiz_hide_correct_answer_user_history_quiz = (isset( $_REQUEST['ays_quiz_hide_correct_answer_user_history_quiz'] ) && $_REQUEST['ays_quiz_hide_correct_answer_user_history_quiz'] == "on") ? "on" : "off";
 
             // Extra shortcodes / User bestscore message from admin
-            $ays_user_bestscore_message_admin = (isset($_REQUEST['ays_user_bestscore_message_admin']) && $_REQUEST['ays_user_bestscore_message_admin'] != '' ) ? stripslashes( wp_kses_post($_REQUEST['ays_user_bestscore_message_admin']) ) : '';
+            $ays_user_bestscore_message_admin = (isset($_REQUEST['ays_user_bestscore_message_admin']) && $_REQUEST['ays_user_bestscore_message_admin'] != '' ) ? wp_kses_post( wp_unslash( $_REQUEST['ays_user_bestscore_message_admin'] ) ) : '';
 
             // Extra shortcodes / User bestscore message when not result yet
-            $ays_user_bestscore_message = (isset($_REQUEST['ays_user_bestscore_message']) && $_REQUEST['ays_user_bestscore_message'] != '' ) ?  stripslashes( wp_kses_post($_REQUEST['ays_user_bestscore_message']) ) : '';
+            $ays_user_bestscore_message = (isset($_REQUEST['ays_user_bestscore_message']) && $_REQUEST['ays_user_bestscore_message'] != '' ) ?  wp_kses_post( wp_unslash( $_REQUEST['ays_user_bestscore_message'] ) ) : '';
 
 
             // Gamipress Integration / Enable Quiz Pass Score

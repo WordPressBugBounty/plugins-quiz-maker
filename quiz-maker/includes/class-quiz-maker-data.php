@@ -189,6 +189,26 @@ class Quiz_Maker_Data {
         );
     }
 
+    /**
+     * Adds slashes to sanitized (unslashed) HTML, because the plugin stores slashed data.
+     *
+     * Quotes inside the tags stay unslashed, because some outputs do not strip slashes.
+     *
+     * @param string $content Unslashed content.
+     *
+     * @return string Slashed content.
+     */
+    public static function ays_quiz_slash_html( $content ) {
+        $parts = preg_split( '/(<[^>]*>)/', $content, -1, PREG_SPLIT_DELIM_CAPTURE );
+
+        foreach ( $parts as $key => $part ) {
+            // Odd parts are the tags: their quotes must not be slashed.
+            $parts[$key] = ( $key % 2 ) ? str_replace( '\\', '\\\\', $part ) : wp_slash( $part );
+        }
+
+        return implode( '', $parts );
+    }
+
     public static function ays_quiz_custom_allowed_html() {
         $additionalAllowedTags = self::ays_quiz_allowed_html();
         return array_merge(

@@ -312,7 +312,7 @@ class Quiz_Categories_List_Table extends WP_List_Table{
             $id = (isset($_POST['id']) && $_POST['id'] != "") ? absint( sanitize_text_field( $_POST['id'] ) ) : 0;
             $author_id = get_current_user_id();
             $title = (isset($_POST['ays_title']) && $_POST['ays_title'] != "") ? stripslashes( sanitize_text_field( $_POST['ays_title'] ) ) : '';
-            $description = (isset($_POST['ays_description']) && $_POST['ays_description'] != "") ? wp_kses($_POST['ays_description'], $quiz_allowed_html) : '';
+            $description = (isset($_POST['ays_description']) && $_POST['ays_description'] != "") ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['ays_description'] ), $quiz_allowed_html ) ) : '';
             $publish = (isset($_POST['ays_publish']) && $_POST['ays_publish'] != "") ? absint( sanitize_text_field( $_POST['ays_publish'] ) ) : 1;
             $message = '';
             if( $id == 0 ){
@@ -493,7 +493,7 @@ class Quiz_Categories_List_Table extends WP_List_Table{
         $quiz_allowed_html = Quiz_Maker_Data::ays_quiz_custom_allowed_html();
         
         $title = (isset($quiz_category_data['title']) && $quiz_category_data['title'] != "") ? stripslashes( sanitize_text_field( $quiz_category_data['title'] ) ) : __("Copy", 'quiz-maker');
-        $description =  (isset($quiz_category_data['description']) && $quiz_category_data['description'] != "") ? wp_kses( $quiz_category_data['description'], $quiz_allowed_html ) : "";
+        $description =  (isset($quiz_category_data['description']) && $quiz_category_data['description'] != "") ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $quiz_category_data['description'] ), $quiz_allowed_html ) ) : "";
         $publish = (isset($quiz_category_data['published']) && $quiz_category_data['published'] != "") ? absint( sanitize_text_field( $quiz_category_data['published'] ) ) : 0;
 
         $result = $wpdb->insert(

@@ -1356,7 +1356,7 @@ class Quiz_Maker_Admin
         }
 
         $quiz_title = stripslashes( sanitize_text_field( $_REQUEST['ays_quiz_title'] ) );
-        $quiz_description = (isset( $_REQUEST['ays_quick_quiz_description'] ) && $_REQUEST['ays_quick_quiz_description'] != "") ? stripslashes( wp_kses_post( $_REQUEST['ays_quick_quiz_description'] ) ) : "";
+        $quiz_description = (isset( $_REQUEST['ays_quick_quiz_description'] ) && $_REQUEST['ays_quick_quiz_description'] != "") ? wp_kses_post( wp_unslash( $_REQUEST['ays_quick_quiz_description'] ) ) : "";
         $quiz_cat_id = sanitize_text_field( $_REQUEST['ays_quiz_category'] );
         $questions = array_map( 'sanitize_text_field', $_REQUEST['ays_quick_question'] );
         $questions_type = array_map( 'sanitize_text_field', $_REQUEST['ays_quick_question_type'] );

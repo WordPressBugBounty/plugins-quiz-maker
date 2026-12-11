@@ -481,7 +481,7 @@ class Questions_List_Table extends WP_List_Table{
                 if ( $is_exists_ruby ) {
                     $question = $_POST['ays_question'];
                 } else {
-                    $question = wp_kses( $_POST['ays_question'], $quiz_allowed_html );
+                    $question = Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['ays_question'] ), $quiz_allowed_html ) );
                 }
             }
 
@@ -492,7 +492,7 @@ class Questions_List_Table extends WP_List_Table{
             // Question title ( Banner )
             $question_title     = (isset($_POST['ays_question_title']) && $_POST['ays_question_title'] != '') ? sanitize_text_field($_POST['ays_question_title']) : '';
             
-            $question_hint      = (isset($_POST['ays_question_hint']) && $_POST['ays_question_hint'] != '') ? wp_kses( $_POST['ays_question_hint'], $quiz_allowed_html ) : '';
+            $question_hint      = (isset($_POST['ays_question_hint']) && $_POST['ays_question_hint'] != '') ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['ays_question_hint'] ), $quiz_allowed_html ) ) : '';
             $question_image     = (isset( $_POST['ays_question_image'] ) && $_POST['ays_question_image'] != '') ? sanitize_url( $_POST['ays_question_image'] ) : NULL;
 
             // if( $question_image != "" && !is_null($question_image) ){
@@ -524,14 +524,14 @@ class Questions_List_Table extends WP_List_Table{
 
             $answer_values = ( isset($_POST['ays-correct-answer-value']) && ! empty($_POST['ays-correct-answer-value']) )
             ? array_map(function($value) use ($quiz_allowed_html) {
-                return wp_kses($value, $quiz_allowed_html);
+                return Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $value ), $quiz_allowed_html ) );
             }, $_POST['ays-correct-answer-value'])
             : array();
 
             $answer_placeholders = isset($_POST['ays-answer-placeholder']) ? array_map( 'sanitize_text_field', $_POST['ays-answer-placeholder'] ) : array();
-            $wrong_answer_text  = (isset($_POST['wrong_answer_text']) && $_POST['wrong_answer_text'] != '') ? wp_kses( $_POST['wrong_answer_text'], $quiz_allowed_html ) : '';
-            $right_answer_text  = (isset($_POST['right_answer_text']) && $_POST['right_answer_text'] != '') ? wp_kses( $_POST['right_answer_text'], $quiz_allowed_html ) : '';
-            $explanation        = (isset($_POST['explanation']) && $_POST['explanation'] != '') ? wp_kses( $_POST['explanation'], $quiz_allowed_html ) : '';
+            $wrong_answer_text  = (isset($_POST['wrong_answer_text']) && $_POST['wrong_answer_text'] != '') ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['wrong_answer_text'] ), $quiz_allowed_html ) ) : '';
+            $right_answer_text  = (isset($_POST['right_answer_text']) && $_POST['right_answer_text'] != '') ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['right_answer_text'] ), $quiz_allowed_html ) ) : '';
+            $explanation        = (isset($_POST['explanation']) && $_POST['explanation'] != '') ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['explanation'] ), $quiz_allowed_html ) ) : '';
             $not_influence_to_score = (isset($_POST['ays_not_influence_to_score']) && $_POST['ays_not_influence_to_score'] == 'on') ? 'on' : 'off';
 
             // Question weight
@@ -579,7 +579,7 @@ class Questions_List_Table extends WP_List_Table{
             $max_selection_number = ( isset($_POST['ays_max_selection_number']) && $_POST['ays_max_selection_number'] != '' ) ? intval( sanitize_text_field ( $_POST['ays_max_selection_number'] ) ) : '';
 
             // Note text
-            $quiz_question_note_message = ( isset($_POST['ays_quiz_question_note_message']) && $_POST['ays_quiz_question_note_message'] != '' ) ? wp_kses( $_POST['ays_quiz_question_note_message'], $quiz_allowed_html ) : '';
+            $quiz_question_note_message = ( isset($_POST['ays_quiz_question_note_message']) && $_POST['ays_quiz_question_note_message'] != '' ) ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $_POST['ays_quiz_question_note_message'] ), $quiz_allowed_html ) ) : '';
 
             // Enable case sensitive text
             $enable_case_sensitive_text = (isset($_POST['ays_enable_case_sensitive_text']) && sanitize_text_field( $_POST['ays_enable_case_sensitive_text'] ) == 'on') ? 'on' : 'off';
@@ -1086,7 +1086,7 @@ class Questions_List_Table extends WP_List_Table{
         $max_selection_number = ( isset($question_options['max_selection_number']) && $question_options['max_selection_number'] != '' ) ? intval( sanitize_text_field ( $question_options['max_selection_number'] ) ) : '';
 
         // Note text
-        $quiz_question_note_message = ( isset($question_options['quiz_question_note_message']) && $question_options['quiz_question_note_message'] != '' ) ? wp_kses( $question_options['quiz_question_note_message'], $quiz_allowed_html ) : '';
+        $quiz_question_note_message = ( isset($question_options['quiz_question_note_message']) && $question_options['quiz_question_note_message'] != '' ) ? Quiz_Maker_Data::ays_quiz_slash_html( wp_kses( wp_unslash( $question_options['quiz_question_note_message'] ), $quiz_allowed_html ) ) : '';
 
         // Enable case sensitive text
         $enable_case_sensitive_text = (isset($question_options['enable_case_sensitive_text']) && sanitize_text_field( $question_options['enable_case_sensitive_text'] ) == 'on') ? 'on' : 'off';
