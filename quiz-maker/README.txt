@@ -4,7 +4,7 @@ Donate link: https://quiz-plugin.com/pricing/
 Tags:  exam, quiz, quizzes, education, quiz maker
 Requires at least: 4.0
 Tested up to: 7.2
-Stable tag: 6.7.2.5
+Stable tag: 6.7.2.6
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -288,14 +288,16 @@ New Fox LMS plugin: Use the potential of your online learning platform with the 
 
 == Screenshots ==
 
-1.  WordPress Quiz Plugin - front end quiz preview in action
-2.  WordPress Quiz Plugin - dashboard edit quiz preview in action
-3.  WordPress Quiz Plugin - front end question
-4.  WordPress Quiz Plugin - front end question with image
-5.  WordPress Quiz Plugin - front end results page
-6.  WordPress Quiz Plugin - dashboard edit quiz
-7.  WordPress Quiz Plugin - dashboard quiz settings page
-8.  WordPress Quiz Plugin - dashboard quiz styles page
+1. WordPress Quiz Maker - Quiz creation and 8 question types
+2. Front-end quiz preview from start to finish
+3. Quiz questions with images, audio and video
+4. Quiz design and color customization
+5. Question bank and randomization of questions and answers
+6. Quiz timer settings and countdown preview
+7. Quiz password protection, login restrictions and scheduling
+8. Automatic grading and answer explanations
+9. Custom result messages based on quiz scores
+10. Participant information form and quiz results
 
 
 
@@ -454,6 +456,9 @@ Do you wonder how to create a Math Quiz with hard mathematical equations in Word
 For example, to add a squared symbol, you need to write down the following sign ^2. (do not forget to insert $ character to mark the beginning and ending).
 
 == Changelog ==
+
+= 6.7.2.6 ( Dec 14, 2026 ) =
+* Added: Quiz category quizzes count shortcode to the General Settings page
 
 = 6.7.2.5 ( Dec 11, 2026 ) =
 * Fixed: HTML attributes breaking on save with WordPress 7.2

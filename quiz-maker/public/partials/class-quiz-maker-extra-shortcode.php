@@ -94,6 +94,7 @@ class Ays_Quiz_Maker_Extra_Shortcodes_Public
         add_shortcode('ays_quiz_description', array($this, 'ays_generate_quiz_description_method'));
         add_shortcode('ays_quiz_image', array($this, 'ays_generate_quiz_image_method'));
         add_shortcode('ays_quiz_time', array($this, 'ays_generate_quiz_time_method'));
+        add_shortcode('ays_quiz_category_quizzes_count', array($this, 'ays_generate_category_quizzes_count_method'));
     }
 
     /*
@@ -2212,6 +2213,67 @@ class Ays_Quiz_Maker_Extra_Shortcodes_Public
     /*
     ==========================================
         Show quiz time | End
+    ==========================================
+    */
+
+    /*
+    ==========================================
+        Show quiz category quizzes count | Start
+    ==========================================
+    */
+
+    public function ays_generate_category_quizzes_count_method( $attr ) {
+
+        $id = (isset($attr['id']) && $attr['id'] != '') ? absint( sanitize_text_field($attr['id']) ) : null;
+
+        if (is_null($id) || $id == 0 ) {
+            return "";
+        }
+
+        $unique_id = uniqid();
+        $this->unique_id = $unique_id;
+        $this->unique_id_in_class = $id . "-" . $unique_id;
+
+        $quizzes_count = $this->ays_generate_category_quizzes_count_html( $id );
+
+        return str_replace(array("\r\n", "\n", "\r"), "\n", $quizzes_count);
+    }
+
+    public function ays_generate_category_quizzes_count_html( $id ) {
+
+        $category = Quiz_Maker_Public::get_quiz_category_by_id( $id );
+
+        if( is_null( $category ) || empty( $category ) ){
+            return "";
+        }
+
+        $quizzes_count = self::ays_quiz_get_category_quizzes_count( $id );
+
+        $content_html = array();
+
+        $content_html[] = "<span class='". $this->html_name_prefix ."category-quizzes-count' id='". $this->html_name_prefix ."category-quizzes-count-". $this->unique_id_in_class ."' data-id='". $this->unique_id ."'>";
+            $content_html[] = esc_html( $quizzes_count );
+        $content_html[] = "</span>";
+
+        return implode( '' , $content_html);
+    }
+
+    public static function ays_quiz_get_category_quizzes_count( $id ){
+        global $wpdb;
+
+        $sql = $wpdb->prepare(
+            "SELECT COUNT(*) FROM {$wpdb->prefix}aysquiz_quizes WHERE quiz_category_id = %d AND published = 1",
+            absint( $id )
+        );
+
+        $count = $wpdb->get_var( $sql );
+
+        return absint( $count );
+    }
+
+    /*
+    ==========================================
+        Show quiz category quizzes count | End
     ==========================================
     */
 }
