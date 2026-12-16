@@ -4,7 +4,7 @@ Donate link: https://quiz-plugin.com/pricing/
 Tags:  exam, quiz, quizzes, education, quiz maker
 Requires at least: 4.0
 Tested up to: 7.2
-Stable tag: 6.7.2.6
+Stable tag: 6.7.2.7
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -24,6 +24,26 @@ QUIZ MAKER plugin allows you to make an unlimited number of Quizzes, Exams and T
 https://www.youtube.com/watch?v=oKPOdbZahK0
 
 [Quiz Maker](https://quiz-plugin.com/?utm_source=wporg&utm_medium=free&utm_campaign=wordpress-quiz-plugin) is a powerful WordPress quiz plugin that helps you create interactive quizzes, online exams, personality tests, trivia quizzes, knowledge tests, IQ quizzes, true-or-false quizzes, yes-or-no quizzes, BuzzFeed-style quizzes, and more. Create questions, choose question types, customize the design, and publish engaging quizzes on your website in just a few minutes.
+
+#### Create quizzes with AI (MCP Integration)
+
+Quiz Maker supports **Model Context Protocol (MCP)**, allowing you to connect your WordPress quiz plugin to AI assistants like **ChatGPT, Claude**, and other MCP-compatible tools.
+
+With the free MCP integration, you can:
+
+* Create complete quizzes with AI-generated questions and answers.
+* Edit and organize existing quizzes and questions.
+* Customize quiz settings, styles, and timers.
+* Manage quiz and question categories.
+* Analyze quiz results and performance statistics.
+
+Simply describe the quiz you want to create in your own words. For example:
+
+> Create a 10-question English grammar quiz for beginners with multiple-choice questions, randomized answers, and a 5-minute timer.
+
+Your AI assistant will create and configure the quiz directly on your WordPress website, saving you time and effort.
+
+**MCP integration is available in the free version of Quiz Maker.**
 
 There are 10+ types of questions available to use:
 
@@ -200,6 +220,7 @@ The privacy policy can be found at this URL https://ipinfo.io/privacy-policy
 *   Unlimited Questions
 *   Question weight/points
 *   Answer weight/points
+*   MCP Integration
 *   Intervals (Score-based Conditional result messages)
 *   Results sheet
 *   Question Image
@@ -257,7 +278,7 @@ The privacy policy can be found at this URL https://ipinfo.io/privacy-policy
 
 **Connect with your Favorite Tools and Plugins** ([Pro feature](https://quiz-plugin.com/pricing/?utm_source=wporg&utm_medium=free&utm_campaign=favorite-tools-and-plugins))
 
-PayPal integration (paid quiz), Stripe integration (paid quiz), Razorpay integration (paid quiz), Mailchimp integration, Campaign Monitor integration, Zapier integration, Slack integration, Recaptcha integration, ActiveCampaign integration, ConvertKit integration, GetResponse integration, Brevo integration, MailerLite integration, Mailpoet integration, WooCommerce integration, Easy Digital Downloads integration, GamiPress integration, MyCred integration, Google sheet Integration, MCP Integration.
+MCP Integration, PayPal integration (paid quiz), Stripe integration (paid quiz), Razorpay integration (paid quiz), Mailchimp integration, Campaign Monitor integration, Zapier integration, Slack integration, Recaptcha integration, ActiveCampaign integration, ConvertKit integration, GetResponse integration, Brevo integration, MailerLite integration, Mailpoet integration, WooCommerce integration, Easy Digital Downloads integration, GamiPress integration, MyCred integration, Google sheet Integration.
 
 *[How to upgrade Free to Pro version Without losing your data?](https://quiz-plugin.com/docs/plugin-setup-and-installation/)
 
@@ -456,6 +477,13 @@ Do you wonder how to create a Math Quiz with hard mathematical equations in Word
 For example, to add a squared symbol, you need to write down the following sign ^2. (do not forget to insert $ character to mark the beginning and ending).
 
 == Changelog ==
+
+= 6.7.2.7 ( Dec 16, 2026 ) =
+* Added: AI Builder (MCP) page to connect Quiz Maker to Claude, ChatGPT, and other AI assistants
+* Added: Compatibility with the Quiz Maker MCP to create quizzes and questions from a prompt
+* Added: Option to manage quiz settings, styles, and results with AI via the MCP
+* Added: Installation guide, and documentation link for the MCP
+* Improved: Made some changes to the admin dashboard
 
 = 6.7.2.6 ( Dec 14, 2026 ) =
 * Added: Quiz category quizzes count shortcode to the General Settings page
@@ -1291,340 +1319,6 @@ For example, to add a squared symbol, you need to write down the following sign 
 * Improved: Code correction on the admin dashboard and front-end
 * Tested: Compatible up to 6.8
 * Fixed: CSS conflict with the Panorama Viewer plugin
-
-= 6.6.9.9 =
-* Fixed: CSS conflict with the HTML5 Video Player plugin
-* Fixed: Background Image saving problem on the Quiz edit page
-
-= 6.6.9.8 =
-* Added: Enable Default Hide suboption for the Quick Quiz Popup
-
-= 6.6.9.7 =
-* Added: Enable the Show/Hide toggle option for the Quick Quiz Popup
-* Improved: Some Styles on the admin dashboard
-* Updated: POT file
-
-= 6.6.9.6 =
-* Added: Preview Quiz button on the Quick Quiz Preview Popup
-* Improved: Styles on the Quizzes page
-
-= 6.6.9.5 =
-* Added: Show only wrong answers option for the Quick Quiz Popup
-
-= 6.6.9.4 =
-* Added: Auto-generate custom post for immediate quiz preview on front-end
-* Added: Preview link on the Quizzes List Table
-* Added: Preview Quiz button on the Preview Popup of the created quiz
-
-= 6.6.9.3 =
-* Added: Show wrong answers first option for the Quick Quiz Popup
-
-= 6.6.9.2 =
-* Added: Hide correct answers option for the Quick Quiz Popup
-
-= 6.6.9.1 =
-* Added: Show question results on the results page option for the Quick Quiz Popup
-
-= 6.6.9.0 =
-* Added: Show Restart button on quiz fail suboption for Quiz restart button
-
-= 6.6.8.9 =
-* Added: Enable Default Hide suboption for the Show question results option
-
-= 6.6.8.8 =
-* Improved: Code correction on the front-end and admin dashboard
-
-= 6.6.8.7 =
-* Added: Display score option for the Quick Quiz Popup
-* Improved: Code correction on the admin dashboard
-
-= 6.6.8.6 =
-* Added: Show quiz description option for the Quick Quiz Popup
-
-= 6.6.8.5 =
-* Added: Show title option for the Quick Quiz Popup
-* Improved: Code correction on the admin dashboard
-
-= 6.6.8.4 =
-* Added: Show messages for right/wrong answers option for the Quick Quiz Popup
-
-= 6.6.8.3 =
-* Added: Answers view option for the Quick Quiz Popup
-
-= 6.6.8.2 =
-* Added: Questions numbering option for the Quick Quiz Popup
-
-= 6.6.8.1 =
-* Improved: Code correction on the front-end and admin dashboard
-
-= 6.6.8.0 =
-* Added: Show question explanation option for the Quick Quiz Popup
-* Tested: Compatible up to 6.7.2
-
-= 6.6.7.9 =
-* Added: Wrong answer font weight option for the Quick Quiz Popup
-
-= 6.6.7.8 =
-* Added: Warning text color suboption for the Timer option
-
-= 6.6.7.7 =
-* Added: Wrong answer letter spacing option for the Quick Quiz Popup
-
-= 6.6.7.6 =
-* Added: Wrong answer text decoration option for the Quick Quiz Popup
-
-= 6.6.7.5 =
-* Added: Tooltips for the image size handling
-
-= 6.6.7.4 =
-* Added: Wrong answer text transformation option for the Quick Quiz Popup
-* Updated: POT file
-
-= 6.6.7.3 =
-* Added: Wrong answer font size(on mobile) option for the Quick Quiz Popup
-
-= 6.6.7.2 =
-* Added: Wrong answer font size(on desktop) option for the Quick Quiz Popup
-
-= 6.6.7.1 =
-* Added: Question Title View option on the General Settings Page
-
-= 6.6.7.0 =
-* Improved: Question title functionality on the admin dashboard
-
-= 6.6.6.9 =
-* Added: Collapse/Expand functionality for the Quick Quiz Popup
-
-= 6.6.6.8 =
-* Added: Right answer font weight option for the Quick Quiz Popup
-
-= 6.6.6.7 =
-* Added: Japanese language support
-* Improved: Some changes on the admin dashboard
-
-= 6.6.6.6 =
-* Added: Right answer letter spacing option for the Quick Quiz Popup
-* Updated: POT file
-
-= 6.6.6.5 =
-* Added: Right answer text decoration option for the Quick Quiz Popup
-
-= 6.6.6.4 =
-* Added: Right answer text transformation option for the Quick Quiz Popup
-
-= 6.6.6.3 =
-* Added: Option to customize the "No more reviews" text
-
-= 6.6.6.2 =
-* Added: Right answer font size(on mobile) option for the Quick Quiz Popup
-
-= 6.6.6.1 =
-* Added: Current quiz author website message variable on the General Settings Page
-
-= 6.6.6.0 =
-* Added: Right answer font size(on desktop) option for the Quick Quiz Popup
-
-= 6.6.5.9 =
-* Added: Quiz content mobile max-width option
-
-= 6.6.5.8 =
-* Improved: Some changes on the admin dashboard
-* Updated: POT file
-
-= 6.6.5.7 =
-* Added: Question explanation font weight option for the Quick Quiz Popup
-
-= 6.6.5.6 =
-* Improved: The Question categories edit page design
-
-= 6.6.5.5 =
-* Added: Quiz content max-width option
-* Improved: Some changes on the admin dashboard
-
-= 6.6.5.4 =
-* Added: Collapse/Expand functionality on the quiz edit page
-* Updated: POT file
-
-= 6.6.5.3 =
-* Added: Question explanation letter spacing option for the Quick Quiz Popup
-* Improved: Some changes on the admin dashboard
-
-= 6.6.5.2 =
-* Added: Question explanation text decoration option for the Quick Quiz Popup
-
-= 6.6.5.1 =
-* Improved: The Quiz categories edit page design
-* Improved: Some changes on the admin dashboard
-
-= 6.6.5.0 =
-* Improved: The Quizzes edit page design
-* Improved: The Questions edit page design
-* Tested: Compatible up to 6.7.1
-
-= 6.6.4.9 =
-* Improved: Some changes on the admin dashboard
-
-= 6.6.4.8 =
-* Added: Question explanation text transformation option for the Quick Quiz Popup
-
-= 6.6.4.7 =
-* Added: Customization option for the Dropdown Placeholder Text
-
-= 6.6.4.6 =
-* Added: Question explanation font-size(on mobile) option for the Quick Quiz Popup
-
-= 6.6.4.5 =
-* Added: Question explanation font-size(on desktop) option for the Quick Quiz Popup
-
-= 6.6.4.4 =
-* Added: Admin note font weight option for the Quick Quiz Popup
-* Tested: Compatible up to 6.7
-
-= 6.6.4.3 =
-* Added: Confirmation box for unsaved changes on the admin dashboard
-* Added: Cancel button on the Quiz edit page
-* Improved: Some Styles on the admin dashboard
-
-= 6.6.4.2 =
-* Improved: Some changes on the admin dashboard
-* Updated: POT file
-
-= 6.6.4.1 =
-* Added: Admin note letter spacing option for the Quick Quiz Popup
-
-= 6.6.4.0 =
-* Added: Default text customization option for the "Quiz Finish Confirmation Text" on the General Settings page
-
-= 6.6.3.9 =
-* Added: Admin note text decoration option for the Quick Quiz Popup
-
-= 6.6.3.8 =
-* Added: Admin note text transformation option for the Quick Quiz Popup
-
-= 6.6.3.7 =
-* Added: Admin note font-size(on mobile) option for the Quick Quiz Popup
-
-= 6.6.3.6 =
-* Added: Admin note font-size(on desktop) option for the Quick Quiz Popup
-* Updated: POT file
-
-= 6.6.3.5 =
-* Added: Button border-radius option for the Quick Quiz Popup
-
-= 6.6.3.4 =
-* Added: Button padding(top/bottom) option for the Quick Quiz Popup
-
-= 6.6.3.3 =
-* Added: Button padding(left/right) option for the Quick Quiz Popup
-
-= 6.6.3.2 =
-* Added: Button width option for the Quick Quiz Popup
-
-= 6.6.3.1 =
-* Added: Default customization option for the "Not answered questions" text on the General Settings page
-
-= 6.6.3.0 =
-* Added: Button font-size(on mobile) option for the Quick Quiz Popup
-
-= 6.6.2.9 =
-* Added: Button font-size(on desktop) option for the Quick Quiz Popup
-
-= 6.6.2.8 =
-* Updated: POT file
-* Fixed: Styling problem on the Gutenberg page
-* Fixed: Extra shortcodes empty results problem on the front page
-
-= 6.6.2.7 =
-* Added: Default customization option for "Empty results" text on the General Settings page
-
-= 6.6.2.6 =
-* Added: Button size option for the Quick Quiz Popup
-
-= 6.6.2.5 =
-* Added: Disable answer hover option for the Quick Quiz Popup
-
-= 6.6.2.4 =
-* Added: Default customization option for "Wrong password" text on the General Settings page
-
-= 6.6.2.3 =
-* Added: Answer gap option for the Quick Quiz Popup
-* Improved: Some changes on the admin dashboard
-
-= 6.6.2.2 =
-* Added: Default customization option for "Enter password" text on the General Settings page
-
-= 6.6.2.1 =
-* Added: Answer font size(on mobile) option for the Quick Quiz Popup
-* Updated: POT file
-
-= 6.6.2.0 =
-* Added: Answer font size(on desktop) option for the Quick Quiz Popup
-
-= 6.6.1.9 =
-* Improved: Social buttons option styles
-* Improved: Social Media links option styles
-
-= 6.6.1.8 =
-* Changed: Quiz Maker Documentation link
-* Fixed: Moving to next question without waiting the specified time
-
-= 6.6.1.7 =
-* Added: Default text customization section on the General Settings Page
-* Tested: Compatible up to 6.6.2
-
-= 6.6.1.6 =
-* Added: Question Image sizing option for the Quick Quiz Popup
-
-= 6.6.1.5 =
-* Added: Question image height option for the Quick Quiz Popup
-* Fixed: Code correction on the admin dashboard
-
-= 6.6.1.4 =
-* Added: Expand/Collapse Options Sections feature for the Quick Quiz Popup
-
-= 6.6.1.3 =
-* Added: Question image width option for the Quick Quiz Popup
-
-= 6.6.1.2 =
-* Added: Question text alignment option for the Quick Quiz Popup
-
-= 6.6.1.1 =
-* Added: Site title message variable on the General Settings Page
-
-= 6.6.1.0 =
-* Added: Question font size(On mobile) option for the Quick Quiz Popup
-* Improved: Some changes on the admin dashboard
-
-= 6.6.0.9 =
-* Added: Expand/Collapse Options Sections feature on the Quiz Edit page
-
-= 6.6.0.8 =
-* Improved: Answers table view on the Question Edit Page
-
-= 6.6.0.7 =
-* Improved: Some Styles on the admin dashboard
-* Improved: Info Text for the Elementor and Gutenberg blocks preview
-
-= 6.6.0.6 =
-* Added: Question font size(On desktop) option for the Quick Quiz Popup
-
-= 6.6.0.5 =
-* Added: Animation effect option for the Quick Quiz Popup
-
-= 6.6.0.4 =
-* Added: Font weight option for the Wrong answer text
-
-= 6.6.0.3 =
-* Added: Custom class for quiz container option for the Quick Quiz Popup
-
-= 6.6.0.2 =
-* Added: Font weight option for the Right answer text
-
-= 6.6.0.1 =
-* Added: Quiz title font size(On mobile) option for the Quick Quiz Popup
-
-= 6.6.0.0 =
-* Added: Quiz title font size(On desktop) option for the Quick Quiz Popup
 
 = 1.0.1 =
 * Fixed: bug connected with uninstalling product

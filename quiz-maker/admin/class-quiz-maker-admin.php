@@ -891,6 +891,52 @@ class Quiz_Maker_Admin
         add_action("load-$hook_integrations", array( $this, 'add_tabs' ));
     }
 
+    /**
+     * MCP page that offers the MCP addon. Once the addon is active, it registers
+     * its own page with the same slug, so this one is not added.
+     */
+    public function add_plugin_mcp_submenu(){
+        global $submenu;
+
+        $menu_slug = $this->plugin_name . '-mcp';
+
+        if ( ! empty( $submenu[ $this->plugin_name ] ) && in_array( $menu_slug, wp_list_pluck( $submenu[ $this->plugin_name ], 2 ), true ) ) {
+            return;
+        }
+
+        $menu_item = __('AI Builder (MCP)', 'quiz-maker') . '<span class="ays_menu_badge">' . __('New', 'quiz-maker') . '</span>';
+
+        $hook_mcp = add_submenu_page(
+            $this->plugin_name,
+            __('AI Builder (MCP)', 'quiz-maker'),
+            $menu_item,
+            'manage_options',
+            $menu_slug,
+            array($this, 'display_plugin_mcp_page')
+        );
+
+        add_action("load-$hook_mcp", array( $this, 'add_tabs' ));
+    }
+
+    /**
+     * Plugin file of the MCP addon when it is installed but not active, otherwise an empty string.
+     *
+     * @return string
+     */
+    private function get_installed_mcp_addon(){
+        if ( ! function_exists( 'get_plugins' ) ) {
+            require_once ABSPATH . 'wp-admin/includes/plugin.php';
+        }
+
+        foreach ( array_keys( get_plugins() ) as $plugin_file ) {
+            if ( basename( $plugin_file ) === 'quiz-maker-mcp.php' && ! is_plugin_active( $plugin_file ) ) {
+                return $plugin_file;
+            }
+        }
+
+        return '';
+    }
+
     public function add_plugin_admin_dashboard_menu(){
 
         if (!doing_action('admin_menu')) {
@@ -1054,6 +1100,10 @@ class Quiz_Maker_Admin
 
     public function display_plugin_addons_page(){
         include_once('partials/features/quiz-maker-addons-display.php');
+    }
+
+    public function display_plugin_mcp_page(){
+        include_once('partials/features/quiz-maker-mcp-display.php');
     }
 
     public function display_plugin_results_page(){

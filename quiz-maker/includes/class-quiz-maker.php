@@ -263,6 +263,8 @@ class Quiz_Maker {
         $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_custom_fields_submenu', 110 );
         // $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_orders_submenu', 115 );
         $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_results_submenu', 120 );
+        // After the MCP addon's own submenu (priority 121), which replaces this one.
+        $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_mcp_submenu', 122 );
         $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_integrations_submenu', 125 );
         $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_dashboard_submenu', 132 );
         $this->loader->add_action( 'admin_menu', $plugin_admin, 'add_plugin_general_settings_submenu', 130 );

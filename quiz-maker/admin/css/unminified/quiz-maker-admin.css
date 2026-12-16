@@ -8513,6 +8513,178 @@ div .wp-picker-container .wp-color-result.button {
     }
 }
 
+.ays-quiz-mcp-addon-container {
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.ays-quiz-mcp-addon-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.ays-quiz-mcp-addon-logo {
+    display: flex;
+    flex-shrink: 0;
+    padding: 18px;
+    background: #fff3eb;
+    border-radius: 10px;
+}
+
+.ays-quiz-mcp-addon-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #111827;
+    margin: 0 0 8px;
+}
+
+.ays-quiz-mcp-addon-text {
+    font-size: 14px;
+    line-height: 22px;
+    color: #4b5563;
+    margin: 0 0 16px;
+}
+
+.ays-quiz-mcp-addon-features {
+    margin: 0 0 22px;
+    padding: 0;
+    list-style: none;
+}
+
+.ays-quiz-mcp-addon-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 22px;
+    color: #374151;
+    margin: 0 0 6px;
+}
+
+.ays-quiz-mcp-addon-features svg {
+    flex-shrink: 0;
+    color: #10b981;
+}
+
+.ays-quiz-mcp-addon-action {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
+}
+
+.ays-quiz-mcp-addon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 140px;
+    padding: 10px 24px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #ffffff;
+    background: #3b83f6;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.ays-quiz-mcp-addon-button:hover,
+.ays-quiz-mcp-addon-button:focus {
+    color: #ffffff;
+    background: #2474f5;
+    text-decoration: none;
+}
+
+.ays-quiz-mcp-addon-container .ays-quiz-steps-card {
+    position: relative;
+}
+
+.ays-quiz-mcp-addon-title {
+    padding-right: 30px;
+}
+
+.ays-quiz-mcp-addon-doc {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    padding: 7px;
+    color: #6b7280;
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.ays-quiz-mcp-addon-doc:hover,
+.ays-quiz-mcp-addon-doc:focus {
+    color: #374151;
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.ays-quiz-mcp-addon-note {
+    font-size: 13px;
+    line-height: 20px;
+    color: #6b7280;
+}
+
+.ays-quiz-mcp-addon-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: ays-quiz-mcp-step;
+}
+
+.ays-quiz-mcp-addon-steps li {
+    margin: 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: #4b5563;
+    counter-increment: ays-quiz-mcp-step;
+}
+
+.ays-quiz-mcp-addon-steps li::before {
+    content: counter(ays-quiz-mcp-step);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #6366f1;
+    border-radius: 50%;
+}
+
+.ays-quiz-mcp-addon-steps strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+@media screen and (max-width: 768px) {
+    .ays-quiz-mcp-addon-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ays-quiz-mcp-addon-steps {
+        grid-template-columns: 1fr;
+    }
+}
+
 .ays-quiz-maker-interval-table-settings-container > .col-sm-12 {
     padding: 0;
 }
