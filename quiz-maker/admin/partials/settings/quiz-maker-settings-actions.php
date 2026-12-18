@@ -86,6 +86,7 @@ class Quiz_Maker_Settings_Actions {
             $created_by_text   = (isset($_REQUEST['ays_quiz_created_by_text']) && $_REQUEST['ays_quiz_created_by_text'] != '') ? sanitize_text_field( stripslashes( $_REQUEST['ays_quiz_created_by_text'] ) ) : 'Created by';
             $quiz_expired_message_text   = (isset($_REQUEST['ays_quiz_expired_message_text']) && $_REQUEST['ays_quiz_expired_message_text'] != '') ? sanitize_text_field( stripslashes( $_REQUEST['ays_quiz_expired_message_text'] ) ) : 'The quiz has expired.';
             $already_passed_quiz_message_text   = (isset($_REQUEST['ays_already_passed_quiz_message_text']) && $_REQUEST['ays_already_passed_quiz_message_text'] != '') ? sanitize_text_field( stripslashes( $_REQUEST['ays_already_passed_quiz_message_text'] ) ) : 'You have already passed this quiz.';
+            $anonymous_feedback_text   = (isset($_REQUEST['ays_quiz_anonymous_feedback_text']) && $_REQUEST['ays_quiz_anonymous_feedback_text'] != '') ? sanitize_text_field( stripslashes( $_REQUEST['ays_quiz_anonymous_feedback_text'] ) ) : 'Anonymous feedback';
 
             $default_texts = array(
                 'wrong_shortcode_text'                  => $wrong_shortcode_text,
@@ -109,6 +110,7 @@ class Quiz_Maker_Settings_Actions {
                 'created_by_text'                       => $created_by_text,
                 'quiz_expired_message_text'             => $quiz_expired_message_text,
                 'already_passed_quiz_message_text'      => $already_passed_quiz_message_text,
+                'anonymous_feedback_text'               => $anonymous_feedback_text,
             );
             // Default texts | End
 

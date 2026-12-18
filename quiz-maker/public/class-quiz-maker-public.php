@@ -740,6 +740,7 @@ class Quiz_Maker_Public
         $created_by_text  = (isset($settings_static_texts['created_by_text']) && $settings_static_texts['created_by_text'] != '') ? stripslashes( esc_attr( $settings_static_texts['created_by_text'] ) ) : 'Created by';
         $quiz_expired_message_text  = (isset($settings_static_texts['quiz_expired_message_text']) && $settings_static_texts['quiz_expired_message_text'] != '') ? stripslashes( esc_attr( $settings_static_texts['quiz_expired_message_text'] ) ) : 'The quiz has expired.';
         $already_passed_quiz_message_text  = (isset($settings_static_texts['already_passed_quiz_message_text']) && $settings_static_texts['already_passed_quiz_message_text'] != '') ? stripslashes( esc_attr( $settings_static_texts['already_passed_quiz_message_text'] ) ) : 'You have already passed this quiz.';
+        $anonymous_feedback_text  = (isset($settings_static_texts['anonymous_feedback_text']) && $settings_static_texts['anonymous_feedback_text'] != '') ? stripslashes( esc_attr( $settings_static_texts['anonymous_feedback_text'] ) ) : 'Anonymous feedback';
 
         if ($wrong_shortcode_text === 'Wrong shortcode initialized') {
             $wrong_shortcode_text = __('Wrong shortcode initialized', 'quiz-maker');
@@ -825,6 +826,10 @@ class Quiz_Maker_Public
             $already_passed_quiz_message_text = __('You have already passed this quiz.', 'quiz-maker');
         }
 
+        if ($anonymous_feedback_text === 'Anonymous feedback') {
+            $anonymous_feedback_text = __('Anonymous feedback', 'quiz-maker');
+        }
+
         $texts = array(
             'wrongShortcode'                    => $wrong_shortcode_text,
             'enterPassword'                     => $enter_password_text,
@@ -847,6 +852,7 @@ class Quiz_Maker_Public
             'createdByText'                     => $created_by_text,
             'quizExpiredMessageText'            => $quiz_expired_message_text,
             'alreadyPassedQuizMessageText'      => $already_passed_quiz_message_text,
+            'anonymousFeedbackText'             => $anonymous_feedback_text,
         );
 
         return $texts;
@@ -2793,7 +2799,7 @@ class Quiz_Maker_Public
             $enable_user_cհoosing_anonymous_assessment_html = "";
             if( $quiz_enable_user_cհoosing_anonymous_assessment ){
                 $enable_user_cհoosing_anonymous_assessment_html = "<div class='ays-quiz-user-cհoosing-anonymous-assessment'>
-                <label for='ays-quiz-user-cհoosing-anonymous-assessment-{$id}'>". __("Anonymous feedback", 'quiz-maker') ."</label>
+                <label for='ays-quiz-user-cհoosing-anonymous-assessment-{$id}'>". $this->default_texts['anonymousFeedbackText'] ."</label>
                 <input type='checkbox' name='ays_quiz_user_cհoosing_anonymous_assessment' id='ays-quiz-user-cհoosing-anonymous-assessment-{$id}' class='ays-quiz-user-cհoosing-anonymous-assessment'value='on'/></div>";
             }
 

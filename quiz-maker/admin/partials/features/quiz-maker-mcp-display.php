@@ -2,7 +2,7 @@
 
 if (!defined('ABSPATH')) exit; // Exit if accessed directly
 
-$mcp_addon_url    = 'https://quiz-plugin.com/quiz-maker-mcp-addon.zip?nowprocket&ver=' . AYS_QUIZ_VERSION;
+$mcp_addon_url    = 'https://quiz-plugin.com/mcp-addon/?nowprocket&ver=' . AYS_QUIZ_UTM_VERSION . '&utm_source=dashboard&utm_medium=quiz-free&utm_campaign=mcp-addon-download';
 $mcp_addon_doc    = 'https://quiz-plugin.com/downloads/model-context-protocol-addon/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=mcp-addon-' . AYS_QUIZ_UTM_VERSION;
 $mcp_addon_file   = $this->get_installed_mcp_addon();
 $mcp_can_activate = $mcp_addon_file !== '' && current_user_can( 'activate_plugin', $mcp_addon_file );

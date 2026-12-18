@@ -4564,7 +4564,7 @@ class Quiz_Maker_Admin
                     $content[] = '</div>';
 
                     $content[] = '<div class="ays-quiz-dicount-wrap-box ays-quiz-dicount-wrap-button-box">';
-                        $content[] = '<div class="ays-quiz-dicount-banner-coupon-box" onclick="aysQuizBundleCopyToClipboard(\'QUIZPRO20\')" title="' . __( 'Click to copy coupon code', "ays-popup-box" ) . '">';
+                        $content[] = '<div class="ays-quiz-dicount-banner-coupon-box" onclick="aysQuizBundleCopyToClipboard(\'QUIZPRO20\')" title="' . __( 'Click to copy coupon code', "quiz-maker" ) . '">';
                             $content[] = '<span class="ays-quiz-dicount-banner-coupon-text">QUIZPRO20</span>';
                             $content[] = '<svg class="ays-quiz-dicount-banner-copy-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">';
                                 $content[] = '<path d="M13.5 2.5H6.5C5.67 2.5 5 3.17 5 4V10C5 10.83 5.67 11.5 6.5 11.5H13.5C14.33 11.5 15 10.83 15 10V4C15 3.17 14.33 2.5 13.5 2.5ZM13.5 10H6.5V4H13.5V10ZM2.5 6.5V12.5C2.5 13.33 3.17 14 4 14H10V12.5H4V6.5H2.5Z" fill="white"/>';
