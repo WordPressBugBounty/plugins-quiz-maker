@@ -1001,6 +1001,32 @@ $quiz_custom_texts_login_button = (isset($options['quiz_custom_texts_login_butto
                                             </div><!-- Show button on quiz fail -->
                                         </div><!-- Enable restart button -->
                                         <hr/>
+                                        <div class="form-group row ays_toggle_parent">
+                                            <div class="col-sm-4">
+                                                <label for="ays_quick_quiz_enable_exit_button">
+                                                    <?php echo esc_html__('Enable Exit button','quiz-maker'); ?>
+                                                </label>
+                                            </div>
+                                            <div class="col-sm-1">
+                                                <input type="checkbox" class="ays-enable-timer1 ays_toggle_checkbox" id="ays_quick_quiz_enable_exit_button" name="ays_quick_quiz_enable_exit_button" value="on" />
+                                            </div>
+                                            <div class="col-sm-7 ays_toggle_target ays_divider_left display_none">
+                                                <div class="form-group row">
+                                                    <div class="col-sm-4">
+                                                        <label for="ays_quick_quiz_exit_redirect_url">
+                                                            <?php echo esc_html__('Redirect URL','quiz-maker'); ?>
+                                                            <a class="ays_help" data-toggle="tooltip" title="<?php echo esc_attr__('The custom URL address for EXIT button in finish page.','quiz-maker'); ?>">
+                                                                <i class="ays_fa ays_fa_info_circle"></i>
+                                                            </a>
+                                                        </label>
+                                                    </div>
+                                                    <div class="col-sm-8">
+                                                        <input type="text" class="ays-text-input" id="ays_quick_quiz_exit_redirect_url" name="ays_quick_quiz_exit_redirect_url" value="" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div><!-- Enable Exit button -->
+                                        <hr/>
                                         <div class="form-group row">
                                             <div class="col-sm-4">
                                                 <label for="ays_quick_quiz_enable_progress_bar">

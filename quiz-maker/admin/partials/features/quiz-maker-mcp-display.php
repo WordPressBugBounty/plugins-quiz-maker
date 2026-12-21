@@ -4,6 +4,7 @@ if (!defined('ABSPATH')) exit; // Exit if accessed directly
 
 $mcp_addon_url    = 'https://quiz-plugin.com/mcp-addon/?nowprocket&ver=' . AYS_QUIZ_UTM_VERSION . '&utm_source=dashboard&utm_medium=quiz-free&utm_campaign=mcp-addon-download';
 $mcp_addon_doc    = 'https://quiz-plugin.com/downloads/model-context-protocol-addon/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=mcp-addon-' . AYS_QUIZ_UTM_VERSION;
+$mcp_addon_learn  = 'https://quiz-plugin.com/downloads/model-context-protocol-addon/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=mcp-addon-learn-more-' . AYS_QUIZ_UTM_VERSION;
 $mcp_addon_file   = $this->get_installed_mcp_addon();
 $mcp_can_activate = $mcp_addon_file !== '' && current_user_can( 'activate_plugin', $mcp_addon_file );
 
@@ -56,6 +57,9 @@ $mcp_features = array(
                             <a href="<?php echo esc_url( $mcp_addon_url ); ?>" class="ays-quiz-mcp-addon-button">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path><path d="M12 15V3"></path></svg>
                                 <?php echo esc_html__('Download', 'quiz-maker'); ?>
+                            </a>
+                            <a href="<?php echo esc_url( $mcp_addon_learn ); ?>" target="_blank" class="ays-quiz-mcp-addon-button ays-quiz-mcp-addon-button-secondary">
+                                <?php echo esc_html__('Learn more', 'quiz-maker'); ?>
                             </a>
                         <?php endif; ?>
                     </div>

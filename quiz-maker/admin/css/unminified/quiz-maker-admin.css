@@ -8599,6 +8599,19 @@ div .wp-picker-container .wp-color-result.button {
     text-decoration: none;
 }
 
+.ays-quiz-mcp-addon-button.ays-quiz-mcp-addon-button-secondary {
+    color: #374151;
+    background: transparent;
+    border: 1px solid #d1d5db;
+    padding: 9px 23px;
+}
+
+.ays-quiz-mcp-addon-button.ays-quiz-mcp-addon-button-secondary:hover,
+.ays-quiz-mcp-addon-button.ays-quiz-mcp-addon-button-secondary:focus {
+    color: #111827;
+    background: #f3f4f6;
+}
+
 .ays-quiz-mcp-addon-container .ays-quiz-steps-card {
     position: relative;
 }
@@ -10547,7 +10560,7 @@ div.ays-notice-banner {
 
 @media screen and (max-width: 768px) {
     div.ays-notice-banner {
-        width: calc(100% - 40px);
+        width: calc(100% - 12px);
     }
 
     .ays-notice-banner #navigation-container {
