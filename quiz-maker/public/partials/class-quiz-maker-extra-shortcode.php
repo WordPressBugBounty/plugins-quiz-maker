@@ -95,6 +95,7 @@ class Ays_Quiz_Maker_Extra_Shortcodes_Public
         add_shortcode('ays_quiz_image', array($this, 'ays_generate_quiz_image_method'));
         add_shortcode('ays_quiz_time', array($this, 'ays_generate_quiz_time_method'));
         add_shortcode('ays_quiz_category_quizzes_count', array($this, 'ays_generate_category_quizzes_count_method'));
+        add_shortcode('ays_quiz_link', array($this, 'ays_generate_quiz_link_method'));
     }
 
     /*
@@ -2274,6 +2275,62 @@ class Ays_Quiz_Maker_Extra_Shortcodes_Public
     /*
     ==========================================
         Show quiz category quizzes count | End
+    ==========================================
+    */
+
+    /*
+    ==========================================
+        Show quiz link | Start
+    ==========================================
+    */
+
+    public function ays_generate_quiz_link_method( $attr ) {
+
+        $id = (isset($attr['id']) && $attr['id'] != '') ? absint( sanitize_text_field($attr['id']) ) : null;
+
+        if (is_null($id) || $id == 0 ) {
+            return "";
+        }
+
+        $unique_id = uniqid();
+        $this->unique_id = $unique_id;
+        $this->unique_id_in_class = $id . "-" . $unique_id;
+
+        $quiz_link = $this->ays_generate_quiz_link_html( $id );
+
+        return str_replace(array("\r\n", "\n", "\r"), "\n", $quiz_link);
+    }
+
+    public function ays_generate_quiz_link_html( $id ) {
+
+        $quiz_data = self::get_quiz_by_id( $id );
+
+        if( is_null( $quiz_data ) || empty( $quiz_data ) ){
+            return "";
+        }
+
+        // Main quiz URL from the quiz edit page
+        $quiz_url = (isset($quiz_data['quiz_url']) && $quiz_data['quiz_url'] != '') ? esc_url( $quiz_data['quiz_url'] ) : "";
+
+        if ( $quiz_url == "" ) {
+            return "";
+        }
+
+        $quiz_title = (isset($quiz_data['title']) && $quiz_data['title'] != '') ? sanitize_text_field( stripslashes( $quiz_data['title'] ) ) : "";
+        $link_text  = ( $quiz_title != "" ) ? $quiz_title : $quiz_url;
+
+        $content_html = array();
+
+        $content_html[] = "<a href='". $quiz_url ."' class='". $this->html_name_prefix ."quiz-link' id='". $this->html_name_prefix ."quiz-link-". $this->unique_id_in_class ."' data-id='". $this->unique_id ."'>";
+            $content_html[] = esc_html( $link_text );
+        $content_html[] = "</a>";
+
+        return implode( '' , $content_html);
+    }
+
+    /*
+    ==========================================
+        Show quiz link | End
     ==========================================
     */
 }

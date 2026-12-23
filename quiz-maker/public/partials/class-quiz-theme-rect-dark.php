@@ -47,6 +47,7 @@ class Quiz_Theme_Rect_Dark extends Quiz_Maker_Public{
         $this->theme_name       = $theme_name;
         $this->settings         = $settings;
         $this->buttons_texts    = $buttons_texts;
+        $this->default_texts    = self::ays_set_quiz_default_texts( $this->plugin_name, array() );
         
         $this->define_theme_styles();
         $this->define_theme_scripts();

@@ -5300,6 +5300,23 @@
                                 <div class="col-sm-12" style="padding:20px;">
                                     <div class="form-group row">
                                         <div class="col-sm-4">
+                                            <label for="ays_quiz_link">
+                                                <?php echo esc_html__( "Show quiz link", 'quiz-maker' ); ?>
+                                                <a class="ays_help" data-toggle="tooltip" title="<?php echo esc_attr__( "Enter the Quiz ID to display a link to the selected quiz. The link uses the Main quiz URL from the quiz settings and the quiz title as its text. The shortcode will be empty if the Main quiz URL is not set.", 'quiz-maker' ); ?>">
+                                                    <i class="ays_fa ays_fa_info_circle"></i>
+                                                </a>
+                                            </label>
+                                        </div>
+                                        <div class="col-sm-8">
+                                            <input type="text" id="ays_quiz_link" class="ays-text-input" onclick="this.setSelectionRange(0, this.value.length)" readonly="" value='[ays_quiz_link id="Your_Quiz_ID"]'>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group row" style="padding:0px;margin:0;">
+                                <div class="col-sm-12" style="padding:20px;">
+                                    <div class="form-group row">
+                                        <div class="col-sm-4">
                                             <label for="ays_quiz_category_quizzes_count">
                                                 <?php echo esc_html__( "Show quiz category quizzes count", 'quiz-maker' ); ?>
                                                 <a class="ays_help" data-toggle="tooltip" title="<?php echo esc_attr__( "Enter the Quiz Category ID to display the number of published quizzes in the selected category.", 'quiz-maker' ); ?>">
