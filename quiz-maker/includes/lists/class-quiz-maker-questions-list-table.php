@@ -223,9 +223,9 @@ class Questions_List_Table extends WP_List_Table{
         }
         $query_str = Quiz_Maker_Admin::ays_query_string(array("status", "fstatus"));
         $status_links = array(
-            "all" => "<a ".$selected_all." href='?".esc_attr( $query_str )."'>". __( 'All', 'quiz-maker' )." (".$all_count.")</a>",
-            "published" => "<a ".$selected_1." href='?".esc_attr( $query_str )."&fstatus=1'>". __( 'Published', 'quiz-maker' )." (".$published_count.")</a>",
-            "unpublished"   => "<a ".$selected_0." href='?".esc_attr( $query_str )."&fstatus=0'>". __( 'Unpublished', 'quiz-maker' )." (".$unpublished_count.")</a>"
+            "all" => "<a ".$selected_all." href='".esc_url( '?' . $query_str )."'>". esc_html__( 'All', 'quiz-maker' )." (".absint( $all_count ).")</a>",
+            "published" => "<a ".$selected_1." href='".esc_url( '?' . $query_str . '&fstatus=1' )."'>". esc_html__( 'Published', 'quiz-maker' )." (".absint( $published_count ).")</a>",
+            "unpublished"   => "<a ".$selected_0." href='".esc_url( '?' . $query_str . '&fstatus=0' )."'>". esc_html__( 'Unpublished', 'quiz-maker' )." (".absint( $unpublished_count ).")</a>"
         );
         return $status_links;
     }
@@ -1636,7 +1636,9 @@ class Questions_List_Table extends WP_List_Table{
                 break;
         }
 
-        $type = "<a href='?".$query_str."&type=".$item['type']."' >".ucfirst( $question_type )."</a>";
+        $type_url = '?' . $query_str . ( $query_str !== '' ? '&' : '' ) . 'type=' . rawurlencode( $item['type'] );
+
+        $type = '<a href="' . esc_url( $type_url ) . '">' . esc_html( ucfirst( $question_type ) ) . '</a>';
         return $type;
     }
 

@@ -736,23 +736,23 @@ if (!defined('ABSPATH')) exit; // Exit if accessed directly
             </table>
         </div>
     </div>
-    <div class="ays-quiz-heading-box ays-quiz-unset-float ays-quiz-heading-box-center" style="gap: 20px;">
+    <div class="ays-quiz-pricing-pre-sale-box">
+        <span class="ays-quiz-pricing-pre-sale-text"><?php echo esc_html__('Have a pre-sale question?', 'quiz-maker'); ?></span>
+        <a href="<?php echo esc_url('https://calendly.com/ays-pro-info'); ?>" target="_blank" rel="noopener noreferrer" class="ays-quiz-pricing-pre-sale-button"><?php echo esc_html__('Book a Call', 'quiz-maker'); ?></a>
+    </div>
+    <div class="ays-quiz-heading-box ays-quiz-unset-float ays-quiz-heading-box-center ays-quiz-pricing-bottom-links" style="gap: 30px;">
         <div class="ays-quiz-wordpress-user-manual-box">
             <a href="<?php echo esc_url('https://quiz-plugin.com/features/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=pricing-menu-all-features-' . AYS_QUIZ_UTM_VERSION); ?>" target="_blank" style="text-decoration: none;font-size: 20px;">
                 <i class="ays_fa ays_fa_file_text" width="24"></i>
                 <span style="margin-left: 3px; text-decoration: underline; font-size: 18px;"><?php echo esc_html__('All Features', "quiz-maker"); ?></span>
             </a>
         </div>
-    </div>
-    <?php if( 1 == 1 ): ?>
-    <div class="ays-quiz-heading-box ays-quiz-unset-float ays-quiz-heading-box-center" style="gap: 20px; margin-top: 30px;">
         <div class="ays-quiz-wordpress-user-manual-box">
-            <a href="<?php echo esc_url('https://quiz.ays-plugins.com/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=pricing-menu-live-demo-' . AYS_QUIZ_UTM_VERSION); ?>" target="_blank" class="ays-quiz-comparison-secondary-button" style="text-decoration: none;font-size: 20px;">
-                <span style="margin-left: 3px; font-size: 18px;"><?php echo esc_html__('Try Pro Version Admin demo', "quiz-maker"); ?></span>
+            <a href="<?php echo esc_url('https://quiz.ays-plugins.com/?utm_source=dashboard&utm_medium=quiz-free&utm_campaign=pricing-menu-live-demo-' . AYS_QUIZ_UTM_VERSION); ?>" target="_blank" style="text-decoration: none;font-size: 20px;">
+                <span style="margin-left: 3px; text-decoration: underline; font-size: 18px;"><?php echo esc_html__('Try Pro Version Admin demo', "quiz-maker"); ?></span>
             </a>
         </div>
     </div>
-    <?php endif; ?>
     <div class="ays-quiz-sm-content-row-sg">
         <div class="ays-quiz-sm-guarantee-container-sg ays-quiz-sm-center-box-sg">
             <img src="<?php echo esc_url( AYS_QUIZ_ADMIN_URL ); ?>/images/money_back_logo.webp" alt="Best money-back guarantee logo">

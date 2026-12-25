@@ -174,10 +174,11 @@ class Question_Categories_List_Table extends WP_List_Table{
         }else{
             $selected_all = " style='font-weight:bold;' ";
         }
+        $ays_list_page = ! empty( $_REQUEST['page'] ) ? sanitize_key( $_REQUEST['page'] ) : '';
         $status_links = array(
-            "all" => "<a ".$selected_all." href='?page=".esc_attr( $_REQUEST['page'] )."'>". __( 'All', 'quiz-maker' )." (".$all_count.")</a>",
-            "published" => "<a ".$selected_1." href='?page=".esc_attr( $_REQUEST['page'] )."&fstatus=1'>". __( 'Published', 'quiz-maker' )." (".$published_count.")</a>",
-            "unpublished"   => "<a ".$selected_0." href='?page=".esc_attr( $_REQUEST['page'] )."&fstatus=0'>". __( 'Unpublished', 'quiz-maker' )." (".$unpublished_count.")</a>"
+            "all" => "<a ".$selected_all." href='".esc_url( '?page=' . $ays_list_page )."'>". esc_html__( 'All', 'quiz-maker' )." (".absint( $all_count ).")</a>",
+            "published" => "<a ".$selected_1." href='".esc_url( '?page=' . $ays_list_page . '&fstatus=1' )."'>". esc_html__( 'Published', 'quiz-maker' )." (".absint( $published_count ).")</a>",
+            "unpublished"   => "<a ".$selected_0." href='".esc_url( '?page=' . $ays_list_page . '&fstatus=0' )."'>". esc_html__( 'Unpublished', 'quiz-maker' )." (".absint( $unpublished_count ).")</a>"
         );
         return $status_links;
     }

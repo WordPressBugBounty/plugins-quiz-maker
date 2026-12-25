@@ -223,16 +223,17 @@ class Results_List_Table extends WP_List_Table{
         }
 
         $admin_url = get_admin_url( null, 'admin.php' );
-        $get_properties = http_build_query($_GET);
+        $get_properties = Quiz_Maker_Admin::ays_query_string( array( 'fstatus' ) );
+        $ays_list_page  = ! empty( $_REQUEST['page'] ) ? sanitize_key( $_REQUEST['page'] ) : '';
 
         $status_links_url = $admin_url . "?" . $get_properties;
         $read_url = esc_url( add_query_arg('fstatus', 1, $status_links_url) );
         $unread_url = esc_url( add_query_arg('fstatus', 0, $status_links_url) );
         
         $status_links = array(
-            "all"       => "<a ".$selected_all." href='?page=".esc_attr( $_REQUEST['page'] )."'>". __( 'All', 'quiz-maker' )." (".$all_count.")</a>",
-            "readed"    => "<a ".$selected_1." href='". $read_url ."'>". __( 'Read', 'quiz-maker' )." (".$published_count.")</a>",
-            "unreaded"  => "<a ".$selected_0." href='". $unread_url ."'>". __( 'Unread', 'quiz-maker' )." (".$unpublished_count.")</a>"
+            "all"       => "<a ".$selected_all." href='".esc_url( '?page=' . $ays_list_page )."'>". esc_html__( 'All', 'quiz-maker' )." (".absint( $all_count ).")</a>",
+            "readed"    => "<a ".$selected_1." href='". $read_url ."'>". esc_html__( 'Read', 'quiz-maker' )." (".absint( $published_count ).")</a>",
+            "unreaded"  => "<a ".$selected_0." href='". $unread_url ."'>". esc_html__( 'Unread', 'quiz-maker' )." (".absint( $unpublished_count ).")</a>"
         );
         return $status_links;
     }    

@@ -4,7 +4,7 @@ Donate link: https://quiz-plugin.com/pricing/
 Tags:  exam, quiz, quizzes, education, quiz maker
 Requires at least: 4.0
 Tested up to: 7.2
-Stable tag: 6.7.2.10
+Stable tag: 6.7.2.11
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -478,7 +478,12 @@ For example, to add a squared symbol, you need to write down the following sign 
 
 == Changelog ==
 
-= 6.7.2.10 =
+= 6.7.2.11 ( Dec 25, 2026 ) =
+* Added: Enable Timer option to the Quick Quiz popup
+* Improved: Made some changes to the Pricing page
+* Improved: URL handling for the filter links in the admin list tables
+
+= 6.7.2.10 ( Dec 23, 2026 ) =
 * Added: Quiz link shortcode to the General Settings page
 * Improved: Compatibility with the WPML Advanced Translation Editor for the Quiz Maker block
 * Fixed: PHP warning for Dropdown questions in the Elegant and Rect quiz themes

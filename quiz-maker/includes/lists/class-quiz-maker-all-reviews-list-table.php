@@ -218,8 +218,9 @@ class All_Reviews_List_Table extends WP_List_Table{
             $selected_all = " style='font-weight:bold;' ";
         }
 
+        $ays_list_page = ! empty( $_REQUEST['page'] ) ? sanitize_key( $_REQUEST['page'] ) : '';
         $status_links = array(
-            "all" => "<a ".$selected_all." href='?page=". ( !empty($_REQUEST['page']) ? esc_attr( $_REQUEST['page'] ) : '' ) ."'>". __( 'All', 'quiz-maker' )." (".$all_count.")</a> ".$avg_score,
+            "all" => "<a ".$selected_all." href='".esc_url( '?page=' . $ays_list_page )."'>". esc_html__( 'All', 'quiz-maker' )." (".absint( $all_count ).")</a>"." ".$avg_score,
         );
         return $status_links;
     }

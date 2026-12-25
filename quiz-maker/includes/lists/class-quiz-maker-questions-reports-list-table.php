@@ -117,10 +117,11 @@ class Question_Reports_List_Table extends WP_List_Table{
             $selected_all = " style='font-weight:bold;' ";
         }
 
+        $ays_list_page = ! empty( $_REQUEST['page'] ) ? sanitize_key( $_REQUEST['page'] ) : '';
         $status_links = array(
-            "all" => "<a ".$selected_all." href='?page=".esc_attr( $_REQUEST['page'] )."'>". __( 'All', 'quiz-maker' )." (".$all_count.")</a>",
-            "resolved" => "<a ".$selected_1." href='?page=".esc_attr( $_REQUEST['page'] )."&fstatus=1'>". __( 'Resolved', 'quiz-maker' ) ." (".$resolved_count.")</a>",
-            "in_review"   => "<a ".$selected_0." href='?page=".esc_attr( $_REQUEST['page'] )."&fstatus=0'>". __( 'In review', 'quiz-maker' ) ." (".$in_review_count.")</a>"
+            "all" => "<a ".$selected_all." href='".esc_url( '?page=' . $ays_list_page )."'>". esc_html__( 'All', 'quiz-maker' )." (".absint( $all_count ).")</a>",
+            "resolved" => "<a ".$selected_1." href='".esc_url( '?page=' . $ays_list_page . '&fstatus=1' )."'>". esc_html__( 'Resolved', 'quiz-maker' ) ." (".absint( $resolved_count ).")</a>",
+            "in_review"   => "<a ".$selected_0." href='".esc_url( '?page=' . $ays_list_page . '&fstatus=0' )."'>". esc_html__( 'In review', 'quiz-maker' ) ." (".absint( $in_review_count ).")</a>"
         );
         return $status_links;
     }

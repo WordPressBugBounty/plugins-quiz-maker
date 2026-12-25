@@ -1518,6 +1518,8 @@ class Quiz_Maker_Admin
         $quick_quiz_hide_score                                  = 'off';
         $quick_quiz_enable_restart_button                       = 'on';
         $quick_quiz_enable_exit_button                          = 'off';
+        $quick_quiz_enable_timer                                = 'off';
+        $quick_quiz_timer                                       = 100;
         $quick_quiz_exit_redirect_url                           = '';
         $quick_quiz_enable_progress_bar                         = 'on';
         $quick_quiz_loader                                      = 'default';
@@ -1671,6 +1673,10 @@ class Quiz_Maker_Admin
             // Enable Exit button
             $quick_quiz_enable_exit_button = (isset( $_REQUEST['ays_quick_quiz_enable_exit_button'] ) && $_REQUEST['ays_quick_quiz_enable_exit_button'] == "on") ? "on" : "off";
             $quick_quiz_exit_redirect_url = (isset( $_REQUEST['ays_quick_quiz_exit_redirect_url'] ) && $_REQUEST['ays_quick_quiz_exit_redirect_url'] != '') ? esc_url_raw( stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_exit_redirect_url'] ) ) ) : '';
+
+            // Enable Timer
+            $quick_quiz_enable_timer = (isset( $_REQUEST['ays_quick_quiz_enable_timer'] ) && $_REQUEST['ays_quick_quiz_enable_timer'] == "on") ? "on" : "off";
+            $quick_quiz_timer = (isset( $_REQUEST['ays_quick_quiz_timer'] ) && absint( $_REQUEST['ays_quick_quiz_timer'] ) > 0) ? absint( $_REQUEST['ays_quick_quiz_timer'] ) : 100;
             $quick_quiz_enable_progress_bar = (isset( $_REQUEST['ays_quick_quiz_enable_progress_bar'] ) && $_REQUEST['ays_quick_quiz_enable_progress_bar'] == "on") ? stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_enable_progress_bar'] ) ) : "off";
             $quick_quiz_enable_average_statistical = (isset( $_REQUEST['ays_quick_quiz_enable_average_statistical'] ) && $_REQUEST['ays_quick_quiz_enable_average_statistical'] == "on") ? stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_enable_average_statistical'] ) ) : "off";
             $quick_quiz_disable_store_data = (isset( $_REQUEST['ays_quick_quiz_disable_store_data'] ) && $_REQUEST['ays_quick_quiz_disable_store_data'] == "on") ? stripslashes( sanitize_text_field( $_REQUEST['ays_quick_quiz_disable_store_data'] ) ) : "off";
@@ -2144,7 +2150,7 @@ class Quiz_Maker_Admin
             'text_color'                                        => '#000000',
             'height'                                            => $quick_quiz_height,
             'width'                                             => $quick_quiz_width,
-            'timer'                                             => 100,
+            'timer'                                             => $quick_quiz_timer,
             'information_form'                                  => 'disable',
             'form_name'                                         => '',
             'form_email'                                        => '',
@@ -2174,7 +2180,7 @@ class Quiz_Maker_Admin
             'user_role'                                         => '',
             'result_text'                                       => '',
             'enable_result'                                     => 'off',
-            'enable_timer'                                      => 'off',
+            'enable_timer'                                      => $quick_quiz_enable_timer,
             'enable_pass_count'                                 => $quick_quiz_enable_pass_count,
             'enable_quiz_rate'                                  => $quick_quiz_enable_quiz_rate,
             'enable_rate_avg'                                   => $quick_quiz_enable_rate_avg,
@@ -3756,17 +3762,22 @@ class Quiz_Maker_Admin
     }
     
     public static function ays_query_string($remove_items){
-        $query_string = isset($_SERVER['QUERY_STRING']) && $_SERVER['QUERY_STRING'] != "" ? sanitize_text_field($_SERVER['QUERY_STRING']) : "";
-        $query_items = explode( "&", $query_string );
-        foreach($query_items as $key => $value){
-            $item = explode("=", $value);
-            foreach($remove_items as $k => $i){
-                if(in_array($i, $item)){
-                    unset($query_items[$key]);
+        $remove_items = is_array( $remove_items ) ? $remove_items : array();
+        $query_args   = array();
+
+        if ( ! empty( $_GET ) && is_array( $_GET ) ) {
+            foreach ( wp_unslash( $_GET ) as $key => $value ) {
+                $key = sanitize_key( $key );
+
+                if ( $key === '' || in_array( $key, $remove_items, true ) || is_array( $value ) ) {
+                    continue;
                 }
+
+                $query_args[ $key ] = sanitize_text_field( $value );
             }
         }
-        return implode( "&", $query_items );
+
+        return http_build_query( $query_args, '', '&', PHP_QUERY_RFC3986 );
     }
 
     public function get_question_categories(){

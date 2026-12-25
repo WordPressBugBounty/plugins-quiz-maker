@@ -349,6 +349,30 @@ $quiz_custom_texts_login_button = (isset($options['quiz_custom_texts_login_butto
                                             </div>
                                         </div> <!-- Display all questions on one page -->
                                         <hr/>
+                                        <div class="form-group row ays_toggle_parent">
+                                            <div class="col-sm-4">
+                                                <label for="ays_quick_quiz_enable_timer">
+                                                    <?php echo esc_html__('Enable Timer','quiz-maker'); ?>
+                                                </label>
+                                            </div>
+                                            <div class="col-sm-1">
+                                                <input type="checkbox" class="ays-enable-timer1 ays_toggle_checkbox" id="ays_quick_quiz_enable_timer" name="ays_quick_quiz_enable_timer" value="on" />
+                                            </div>
+                                            <div class="col-sm-7 ays_toggle_target ays_divider_left display_none">
+                                                <div class="form-group row">
+                                                    <div class="col-sm-4">
+                                                        <label for="ays_quick_quiz_timer">
+                                                            <?php echo esc_html__('Timer seconds','quiz-maker'); ?>
+                                                        </label>
+                                                    </div>
+                                                    <div class="col-sm-8">
+                                                        <input type="number" class="ays-text-input" id="ays_quick_quiz_timer" name="ays_quick_quiz_timer" min="1" step="1" value="100" />
+                                                        <p class="ays-important-note"><span><?php echo esc_html__('Note','quiz-maker'); ?>!!</span> <?php echo esc_html__('After timer finished countdowning, quiz will be submitted automatically.','quiz-maker'); ?></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div> <!-- Enable Timer -->
+                                        <hr/>
                                         <div class="form-group row">
                                             <div class="col-sm-4">
                                                 <label for="ays_quick_quiz_enable_correction">
@@ -1015,9 +1039,6 @@ $quiz_custom_texts_login_button = (isset($options['quiz_custom_texts_login_butto
                                                     <div class="col-sm-4">
                                                         <label for="ays_quick_quiz_exit_redirect_url">
                                                             <?php echo esc_html__('Redirect URL','quiz-maker'); ?>
-                                                            <a class="ays_help" data-toggle="tooltip" title="<?php echo esc_attr__('The custom URL address for EXIT button in finish page.','quiz-maker'); ?>">
-                                                                <i class="ays_fa ays_fa_info_circle"></i>
-                                                            </a>
                                                         </label>
                                                     </div>
                                                     <div class="col-sm-8">
